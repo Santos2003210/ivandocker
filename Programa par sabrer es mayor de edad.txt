@@ -1,0 +1,2 @@
+Programa par sabrer es mayor de edad
+edad = imput *("Ingrese su edad:")

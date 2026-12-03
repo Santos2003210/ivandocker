@@ -1,0 +1,1094 @@
+************ : log created on : Sunday June 28 2026 @ 01:22:33
+00:00:00.000 : [sys] running on x86_64 / Windows 11 x64 (version 10.0.26200)
+00:00:00.000 : [sys] Command line:  C:\Program Files (x86)\Steam\steamapps\common\American Truck Simulator\bin\win_x64\amtrucks.exe
+00:00:00.000 : [cpu] AuthenticAMD [AMD Ryzen 7 7735H with Radeon Graphics         ] - 1 package, 8 cores, 16 threads.
+00:00:00.000 : [cpu] logical_id  : 0    1    2    3    4    5    6    7    8    9    10   11   12   13   14   15  
+00:00:00.000 : [cpu] package_id  : 0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0   
+00:00:00.000 : [cpu] core_id     : 0    0    1    1    2    2    3    3    4    4    5    5    6    6    7    7   
+00:00:00.000 : [cpu] thread_id   : 0    1    0    1    0    1    0    1    0    1    0    1    0    1    0    1   
+00:00:00.000 : [cpu] core_type   : P    P    P    P    P    P    P    P    P    P    P    P    P    P    P    P   
+00:00:00.000 : [cpu] freq(MHz)   : 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194 3194
+00:00:00.000 : [cpu] sched_class : 5    5    6    6    4    4    6    6    3    3    2    2    1    1    0    0   
+00:00:00.001 : [sys] using 6 worker thread(s)
+00:00:00.001 : [sys] and 3 worker threads for IO.
+00:00:00.001 : [sys] plus 3 real-time worker threads.
+00:00:00.001 : [sys] using QPC / HPET timer, frequency 10000000Hz
+00:00:00.001 : [mem] physical total: 15613M
+00:00:00.001 : [mem] physical avail: 6880M
+00:00:00.001 : [mem] virtual total: 134217727M
+00:00:00.001 : [mem] virtual avail: 134212554M
+00:00:00.001 : [mem] Allocated 128 MBs for temporary loading buffers
+00:00:00.070 : [xinput] Using XInput version 1.4.0
+00:00:00.137 : [hashfs] version.scs: Created and validated, 2 entries (C8084A9CFD6C26806A10F835373444F130D469F63AC5CEBE97F578D138411376)
+00:00:00.139 : [hashfs] version.scs: Unmounted.
+00:00:00.139 : [ufs] Loaded pack set version 1.60.1.0 created at 1781525912
+00:00:00.166 : [hashfs] effect.scs: Created and validated, 24481 entries (32A4AEF39EE1F5670575495AF4BECAAC723F5EE99C39581206CED63C167E9D0D)
+00:00:00.166 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/effect.scs mounted to core pool.
+00:00:00.293 : [hashfs] base.scs: Created and validated, 143605 entries (4C0A54654DC50789BA8B48D6731D428653A6F4AFEA98E0FD1A52B935BF31B2A7)
+00:00:00.293 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/base.scs mounted to scs pool.
+00:00:00.305 : [hashfs] base_map.scs: Created and validated, 6137 entries (15199218D80772B5668BD052700D33C201E9FA2DB18263D9B45AE5AD06307294)
+00:00:00.305 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/base_map.scs mounted to scs pool.
+00:00:00.353 : [hashfs] base_vehicle.scs: Created and validated, 30765 entries (EC942FB8C31BC3084C0F283E634543350A3120F5C31742F5F2C1EC5D27F1F012)
+00:00:00.354 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/base_vehicle.scs mounted to scs pool.
+00:00:00.401 : [hashfs] base_share.scs: Created and validated, 40322 entries (B38A2DA4B9B5BF3901FF0A593E9D75346042849F1FE44E8ED0ADA572DC498BB1)
+00:00:00.401 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/base_share.scs mounted to scs pool.
+00:00:00.936 : [hashfs] def.scs: Created and validated, 31648 entries (4B9F47603B3E205F965713812557296AD65A9D0DF6A08FDD66F0C494FB572E56)
+00:00:00.936 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/def.scs mounted to scs pool.
+00:00:00.944 : [hashfs] core.scs: Created and validated, 33 entries (C3B9C1D53A5DD1A1E6520457A4DD87E524373AD33282712EA6E8A0154FE107DF)
+00:00:00.945 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/core.scs mounted to core pool.
+00:00:01.128 : [hashfs] locale.scs: Created and validated, 522 entries (DEDF338C5641DD2F3F4353865EEEEFB82F97497BCDB3DD78B6DEF643DFD36F82)
+00:00:01.128 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/locale.scs mounted to core pool.
+00:00:01.136 : [hashfs] base_cfg.scs: Created and validated, 1 entries (3710F5177500B401857348FF878BEB390A0BA8893E82ACD92C8533528B60BDCD)
+00:00:01.136 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/base_cfg.scs mounted to core pool.
+00:00:01.137 : [ufs] core pool: 4 packs, 24881 files, 156 dirs
+00:00:01.159 : [ufs] scs pool: 5 packs, 245738 files, 6739 dirs
+00:00:01.159 : [ufs] Home directory: 'C:/Users/M/Documents/American Truck Simulator'.
+00:00:01.160 : [fs] device C:/Users/M/Documents/American Truck Simulator mounted to user pool.
+00:00:01.183 : [hashfs] dlc_arizona.scs: Created and validated, 3581 entries (D22392806B01D4CDA9F17D09791DCE36827C0ADDEC02AF13713DE95F86BADFB5)
+00:00:01.209 : [hashfs] dlc_bobcat.scs: Created and validated, 1763 entries (3D34753588B67BA0BB6CFA1188FA829B55D8B4457CF4A8DFFC01DC1EB0E9DE15)
+00:00:01.230 : [hashfs] dlc_christmas.scs: Created and validated, 1537 entries (4A4B3656A7E5F5CCAF590319B44AB53A80D7911284F289D9335ACCE8ABDE3612)
+00:00:01.243 : [hashfs] dlc_dragon.scs: Created and validated, 738 entries (C4824D5B7710F5B8D44E30CE325F6A6B67F228D27D264403AD016D89931861E8)
+00:00:01.269 : [hashfs] dlc_farm_machinery.scs: Created and validated, 1902 entries (A2286C537E2E695F38EF84D8D924350CDA96980CBC931E993B44089CFC31BE7A)
+00:00:01.292 : [hashfs] dlc_forest_harvesting.scs: Created and validated, 1709 entries (03B39382E9C252CC6EE0FE81F571139E7A009B71B0B1BAF495D2AB9E003C128A)
+00:00:01.375 : [hashfs] dlc_freightliner_cascadia2019.scs: Created and validated, 2816 entries (2850963CFDD28484B6B563EBCE9B5BBC4168888DD12AC68A1586CF2C9602826B)
+00:00:01.452 : [hashfs] dlc_freightliner_cascadia2024.scs: Created and validated, 2470 entries (97674E85CE55FA4A06C74140B45D45E0CA6679ABA0D7FC174235391AC2541DAC)
+00:00:01.475 : [hashfs] dlc_goodyear.scs: Created and validated, 1512 entries (9DC581B88BC6176753B641975877A9A0A59D0F8C857F8D51D0428DF295DEF3C7)
+00:00:01.490 : [hashfs] dlc_halloween.scs: Created and validated, 921 entries (ED3C4189001505179EFD4F4A4FB18BEF9881EBDF1F848A465EEBFF49E0971AA8)
+00:00:01.517 : [hashfs] dlc_heavy_cargo.scs: Created and validated, 1817 entries (F0E82FC6589083535ABECB9D318C7E4819BC42E5F842210C62678CBE45428B44)
+00:00:01.575 : [hashfs] dlc_international_9900i.scs: Created and validated, 1741 entries (9526D08F7280D3985D45F9F0763419323CA3848B97D2CF2AB18DB3212BB415B6)
+00:00:01.621 : [hashfs] dlc_international_lonestar.scs: Created and validated, 1865 entries (3C14351C8E09E0F3B8509739389AEC9A2292FFE7CF3C0FD688861DE3FDF13A4C)
+00:00:01.774 : [hashfs] dlc_international_lt.scs: Created and validated, 2683 entries (401D1BCC402C85F8B7D44964F2AB48AEF92D5D9FA1C2E26BA5CE09409BD19BA1)
+00:00:01.804 : [hashfs] dlc_jcb.scs: Created and validated, 1960 entries (43D637F801544B6414CE25BA6F3A143F55C069B73A796FD681AFA5B3700D6474)
+00:00:01.852 : [hashfs] dlc_kenworth_t680.scs: Created and validated, 1585 entries (890217AAFD89A1986FBE786069214C332F44F6E9FC3019EB7EADF1F4FC2D99CB)
+00:00:01.910 : [hashfs] dlc_kenworth_t680_2022.scs: Created and validated, 3228 entries (CF01A6177710C27B3888942B5F4DB810B2C4204E0249319AD7D47AE6AABAC79C)
+00:00:01.966 : [hashfs] dlc_kenworth_w900.scs: Created and validated, 4448 entries (4105CD089148512305934C76B5A76208194645AA68BCF71BB93E1BDB43DE2610)
+00:00:01.989 : [hashfs] dlc_krone_agriculture.scs: Created and validated, 1390 entries (2E2F8F0B2138A97E87DC99B0A58A850D76AEA7C0E608AB907641DC19033BE0C2)
+00:00:02.036 : [hashfs] dlc_lodeking.scs: Created and validated, 4453 entries (A8D04E691BCA01DD75F5C1A6E1D36E65B118A8A340BBDFBB374FF4187AC3EE1F)
+00:00:02.084 : [hashfs] dlc_mack_anthem.scs: Created and validated, 2566 entries (C23440092F2E683BC766D37D153FEE417252DAAF385934C7A6B04C304F521EB1)
+00:00:02.138 : [hashfs] dlc_mack_pinnacle.scs: Created and validated, 2028 entries (F47029F5355C8F5811F04BE6E1A26F40F9A5F060F00431303F7C1B5B5C492826)
+00:00:02.163 : [hashfs] dlc_michelin.scs: Created and validated, 1564 entries (B135BC5963FA77B346885CB930BA3B2BC6D61E30DE3D464BEE7F3CE7F9142AB2)
+00:00:02.187 : [hashfs] dlc_neon.scs: Created and validated, 1517 entries (7585C4878BF44CD2C7C549BEC44F68BC755E9995B9292BE4F03C45421B6DDA03)
+00:00:02.198 : [hashfs] dlc_nevada.scs: Created and validated, 857 entries (92F737E110A5CF491634DBB6A775222D5D096CB57905DD8E9C140983C947822D)
+00:00:02.217 : [hashfs] dlc_oversize.scs: Created and validated, 962 entries (EDCEEC44098120C73B9A6CCF9A1738E5F7C593915DFA6D9FEA7B5D28C0E61ADC)
+00:00:02.267 : [hashfs] dlc_peterbilt_389.scs: Created and validated, 1620 entries (621E9C4DEC7BE3E6606FB78EEAF04BD261024650F1C69BC99DC6AFCB453A3B4D)
+00:00:02.312 : [hashfs] dlc_peterbilt_579.scs: Created and validated, 1591 entries (D4F813D0A753AEA25491DBF2701865E47D870E68BA1CD1FE4A40F7E0C923D2D6)
+00:00:02.329 : [hashfs] dlc_pink_ribbon.scs: Created and validated, 854 entries (CAB00619E97A10A7E71DE5EF17E7C04C9B9E394CE07E196633EFF7E46918F4F3)
+00:00:02.342 : [hashfs] dlc_rims.scs: Created and validated, 976 entries (30166869AC95FE6DF3DC0533E131D9EC2BBBCF847592E2924BA3B21371DC64FD)
+00:00:02.369 : [hashfs] dlc_sci_st_wheels.scs: Created and validated, 1502 entries (F42ECE64E59D53B48948106D90CF10A29A9F3E37A2A921329C3F05E2F6D04303)
+00:00:02.395 : [hashfs] dlc_space.scs: Created and validated, 1957 entries (1010BCAF976BFE9488546FEB775BFF96F8E15CC92361C80DF471FBFE77F2C084)
+00:00:02.416 : [hashfs] dlc_sports.scs: Created and validated, 1480 entries (A3B7123C81D019CAE4C3787CF7BEA90C5130BF7A0E87F23E9C24AC18BB771E29)
+00:00:02.436 : [hashfs] dlc_steampunk.scs: Created and validated, 1338 entries (E90EBC86CC5E1F69272FA322723857453A693312636A77DBAA833F77EC8F2EF2)
+00:00:02.472 : [hashfs] dlc_stripes.scs: Created and validated, 3203 entries (BDC8F04102533D10B602668810615ED035599F0BC729CEA34FB1E794E1815390)
+00:00:02.540 : [hashfs] dlc_toys.scs: Created and validated, 4378 entries (83D7BBF687F3548DCDD1D651B5A78B75152BEABB03CCEE3AB5EF057BB8D00E49)
+00:00:02.562 : [hashfs] dlc_valentine.scs: Created and validated, 1417 entries (B1B1E4294D59557F27E79CBED073232341F26A40869991DEA2EEEA2C0BB395FD)
+00:00:02.584 : [hashfs] dlc_volvo_construction.scs: Created and validated, 849 entries (EEF6D50FCE06C74B6E6E9E98C9C55C670BB81CB166791B31AD18428171E3D06F)
+00:00:02.637 : [hashfs] dlc_volvo_vnl.scs: Created and validated, 1673 entries (147684FBA998E4511A553DA459BFED5AEB8684A73D889792E71B73DA2346E52D)
+00:00:02.715 : [hashfs] dlc_volvo_vnl2018.scs: Created and validated, 2833 entries (8AB5C8DEB0C99CE3CB35966AAA082731112174AFDE46AF83EB9267F82411E155)
+00:00:02.786 : [hashfs] dlc_volvo_vnl2025.scs: Created and validated, 2706 entries (82EF37E284AF4505E6C39E3EA3C07800A66CF5CFAF48ADA3D3C028F9DC69695F)
+00:00:02.813 : [hashfs] dlc_volvo_vnr_e.scs: Created and validated, 900 entries (A62BCB4D8FD893F154FE838246382D6D112F147DB310CAF4295FE1B5288C6664)
+00:00:02.837 : [hashfs] dlc_w900_tuning.scs: Created and validated, 4273 entries (ECC9F454686A63502ED76F5AE9FE5CC72595DAA1422ECD34A10919E0FBBF0794)
+00:00:02.861 : [hashfs] dlc_western.scs: Created and validated, 1322 entries (53C835A4DEEC9CF6D4C5B403A81A89048C6325384CEA550698BA34EC5A92C685)
+00:00:02.940 : [hashfs] dlc_westernstar_49x.scs: Created and validated, 3131 entries (948C6E78172A7D91F5B32C4B84A4264BAD342F68E3A66157C71A35C987A0DF5A)
+00:00:03.011 : [hashfs] dlc_westernstar_5700xe.scs: Created and validated, 2082 entries (70BEC82DA005FA54D557CB81A4E5366EAFAFF41C07D0C316E4D6A1FCFEDA26BB)
+00:00:03.080 : [hashfs] dlc_westernstar_57x.scs: Created and validated, 2172 entries (6D76BC7FAC727328BF091881CB157789AB73993A89E25E88AAC28A3F1DB55FE1)
+00:00:03.084 : [mod_package_manager] Requesting Steam Workshop content..
+00:00:03.260 : exec /home/config.cfg
+00:00:03.260 : [sys] Failed to execute (/home/config.cfg), the file does not exist.
+00:00:03.273 : [lang] Language autodetection: 80a
+00:00:03.381 : Selected language: es_es
+00:00:03.381 : American Truck Simulator init ver.1.60.1.0s (rev. 093a3987e9bc)
+00:00:03.382 : [gfx] Selected rendering device 'dx11'.
+00:00:03.384 : [nvapi] NVAPI not detected. (-2)
+00:00:03.876 : [gfx] AGS initialized
+00:00:03.876 : [ags] GPU: 0 (AMD Radeon(TM) Graphics)
+00:00:03.876 : [ags] AMD EyeFinity disabled
+00:00:03.971 : [net]  LOG INFO: Started
+00:00:03.984 : [ACHIEVEMENTS] Loaded achievement data with 130 achievements.
+00:00:03.985 : Setting UI reference mode to: 1440x900...
+00:00:03.988 : [dxgi] Detected following adapters:
+00:00:03.992 : [dxgi] 0 - AMD Radeon(TM) Graphics (32.0.21043.12001) [483 MB]
+00:00:03.995 : [dxgi] Using adapter: AMD Radeon(TM) Graphics (32.0.21043.12001) [483 MB]
+00:00:03.998 : [gfx] Using the DXGI display backend
+00:00:04.176 : [dx11] Using SM5X rendering path
+00:00:04.179 : [dxgi] Selected swapchain color mode:
+00:00:04.179 : [disp] bt2100_pq (hdr) - BT.2100 PQ - R10G10B10A2_UNORM +native
+00:00:04.199 : [win] new windowed size: 116 1
+00:00:04.199 : Window resize notification received: 116 1
+00:00:04.199 : [dxgi] Resizing backbuffers: 116 1 (flags: 800)
+00:00:04.200 : [dx11] Backbuffer acquired
+00:00:04.201 : [dx11] Backbuffer released
+00:00:04.201 : [dxgi] Resizing backbuffers: 1440 900 (flags: 800)
+00:00:04.201 : [dx11] Backbuffer acquired
+00:00:04.204 : [disp] Adapter 0:  on DXGI backend
+00:00:04.204 : [disp] Display 0 : \\.\DISPLAY2 - CRTC @ (0, 0, 3440, 1440)
+00:00:04.204 : [disp] Detected color modes:
+00:00:04.204 : [disp] bt2100_pq (hdr) - BT.2100 PQ - R10G10B10A2_UNORM +native
+00:00:04.204 : [disp] scrgb (hdr) - scRGB - R16G16B16A16_FLOAT +native
+00:00:04.204 : [disp] srgb (sdr) - sRGB - B8G8R8A8_UNORM_SRGB +native
+00:00:04.204 : [disp] bt709_lim (sdr) - BT.709 Limited - B8G8R8A8_UNORM +native
+00:00:04.204 : [disp] Display MinLum: 0.000000, MaxLum 426.000000, MaxAvgLum: 426.000000
+00:00:04.204 : [disp] Display 1 : \\.\DISPLAY1 - CRTC @ (3440, -65, 1920, 1080)
+00:00:04.204 : [disp] Detected color modes:
+00:00:04.204 : [disp] srgb (sdr) - sRGB - B8G8R8A8_UNORM_SRGB +native
+00:00:04.204 : [disp] bt709_lim (sdr) - BT.709 Limited - B8G8R8A8_UNORM +native
+00:00:04.204 : [disp] Display MinLum: 0.500000, MaxLum 270.000000, MaxAvgLum: 270.000000
+00:00:04.214 : [gfx] Considered entries:
+00:00:04.214 :   Generic >300MB
+00:00:04.531 : [r_effect] Rescan took 0.3s
+00:00:06.338 : [sound] Available drivers: #3
+00:00:06.338 : [sound] Driver 0 = Auriculares (Realtek(R) Audio) (48000 Hz) ({8d6c3d8d-5c39-57a8-2e2d-95367dc78d4d})
+00:00:06.338 : [sound] Driver 1 = 2 - ED340CUR X0 (AMD High Definition Audio Device) (48000 Hz) ({6eefd0ae-bc76-0321-7d1e-a61b9bc8e540})
+00:00:06.338 : [sound] Driver 2 = Altavoces (Realtek(R) Audio) (48000 Hz) ({8e89dd42-3223-3f73-644a-dda08042282d})
+00:00:06.504 : [sound] Selecting default audio driver (0).
+00:00:06.650 : Game is running on Steamdeck: no, g_steam_steamdeck_mode 0
+00:00:06.655 : [di8] Initializing device '@@keyboard@@' as 'keyboard'
+00:00:06.658 : [di8] Initializing device '@@i_mouse@@' as 'mouse'
+00:00:06.999 : [THINT] Tutorial hint data loaded successfully
+00:00:07.013 : [dx11] Backbuffer released
+00:00:07.016 : [win] new windowed size: 136 44
+00:00:07.016 : Window resize notification received: 136 44
+00:00:07.016 : [dxgi] Resizing backbuffers: 136 44 (flags: 800)
+00:00:07.018 : [dx11] Backbuffer acquired
+00:00:07.021 : [win] new windowed size: 3440 1440
+00:00:07.021 : Window resize notification received: 3440 1440
+00:00:07.021 : [dx11] Backbuffer released
+00:00:07.021 : [dxgi] Resizing backbuffers: 3440 1440 (flags: 800)
+00:00:07.023 : [dx11] Backbuffer acquired
+00:00:07.025 : [dx11] Backbuffer released
+00:00:07.025 : [dxgi] Resizing backbuffers: 3440 1440 (flags: 800)
+00:00:07.026 : [dx11] Backbuffer acquired
+00:00:07.037 : Banlist loading...
+00:00:07.037 : === BAN LIST ===
+00:00:07.038 : ================
+00:00:07.041 : [mod_package_manager] Received list of the steam workshop subscribed mods. (received 0 mods total, 0 loaded, 0 scheduled for download)
+00:00:07.042 : dispatch
+00:00:07.042 : server_cfg
+00:00:07.043 : exit
+00:00:31.064 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:00:31.558 : mm_flush_repeatedly
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_arizona.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_bobcat.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_christmas.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_dragon.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_farm_machinery.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_forest_harvesting.scs mounted to scs pool.
+00:00:31.588 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_freightliner_cascadia2019.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_freightliner_cascadia2024.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_goodyear.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_halloween.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_heavy_cargo.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_international_9900i.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_international_lonestar.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_international_lt.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_jcb.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_kenworth_t680.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_kenworth_t680_2022.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_kenworth_w900.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_krone_agriculture.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_lodeking.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_mack_anthem.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_mack_pinnacle.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_michelin.scs mounted to scs pool.
+00:00:31.589 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_neon.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_nevada.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_oversize.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_peterbilt_389.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_peterbilt_579.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_pink_ribbon.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_rims.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_sci_st_wheels.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_space.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_sports.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_steampunk.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_stripes.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_toys.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_valentine.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_volvo_construction.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_volvo_vnl.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_volvo_vnl2018.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_volvo_vnl2025.scs mounted to scs pool.
+00:00:31.590 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_volvo_vnr_e.scs mounted to scs pool.
+00:00:31.591 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_w900_tuning.scs mounted to scs pool.
+00:00:31.591 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_western.scs mounted to scs pool.
+00:00:31.591 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_westernstar_49x.scs mounted to scs pool.
+00:00:31.591 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_westernstar_5700xe.scs mounted to scs pool.
+00:00:31.591 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/American Truck Simulator/dlc_westernstar_57x.scs mounted to scs pool.
+00:00:31.625 : [ufs] scs pool: 52 packs, 326894 files, 21453 dirs
+00:00:31.626 : [SAVE MANAGER] Creating backup of local profiles inside '/home/profiles(1.60.1.0s).bak'
+00:00:31.627 : [SAVE MANAGER] Local profiles backup complete
+00:00:31.627 : [SAVE MANAGER] Creating backup of steam profiles inside '/home/steam_profiles(1.60.1.0s).bak'
+00:00:31.700 : [SAVE MANAGER] Steam profiles backup complete
+00:00:31.700 : [SAVE MANAGER] Profiles backup complete
+00:00:31.702 : [GET FILES] File /home/steam_profiles/53414E544F5359595954/config_local.cfg does not exist.
+00:00:31.704 : Config_local file not found, reverting to default.
+00:00:31.704 : uset s_reverb_world "1"
+00:00:31.704 : uset s_reverb_cabin "1"
+00:00:31.704 : uset s_noise_aero "1"
+00:00:31.704 : uset s_noise_windows "1"
+00:00:31.704 : uset s_rumble_enabled "1"
+00:00:31.704 : uset s_reverse_enabled "1"
+00:00:31.704 : uset s_cb_radio_beep_type "roger01"
+00:00:31.704 : uset s_cb_radio_beep_own "0"
+00:00:31.704 : uset s_cb_radio_beep_enabled "1"
+00:00:31.704 : uset s_cb_radio_noise_enabled "1"
+00:00:31.704 : uset g_mp_name_tags "1"
+00:00:31.704 : uset g_chat_fade_out_timer "5"
+00:00:31.704 : uset g_chat_partial_fade_out "0"
+00:00:31.704 : uset g_chat_on_navigation "1"
+00:00:31.704 : uset g_chat_activate "1"
+00:00:31.704 : uset g_chat_close_automatic "0"
+00:00:31.704 : uset g_disable_beacons "0"
+00:00:31.704 : uset g_show_game_blockers "1"
+00:00:31.704 : uset g_show_game_elements "1"
+00:00:31.704 : uset g_hmd_no_3d_background "0"
+00:00:31.704 : uset g_hmd_no_special_menu "0"
+00:00:31.704 : uset g_hmd_reduced_cabin_movement "1"
+00:00:31.704 : uset g_hmd_no_artifical_movement "0"
+00:00:31.704 : uset g_eye_pause_gaze "3000"
+00:00:31.704 : uset g_eye_pause "0"
+00:00:31.704 : uset g_cam_blinker "0"
+00:00:31.705 : uset g_camera_horizon_lock "0.5"
+00:00:31.705 : uset g_cam_physics_value "1.0"
+00:00:31.705 : uset g_cam_physics "1"
+00:00:31.705 : uset g_blind_spot "1"
+00:00:31.705 : uset g_lane_assistant "0"
+00:00:31.705 : uset g_emergency_brake_mode "1"
+00:00:31.705 : uset g_emergency_brake "0"
+00:00:31.705 : uset g_acc "0.0"
+00:00:31.705 : uset g_auto_diff_lock "0"
+00:00:31.705 : uset g_automatic_high_beams "0"
+00:00:31.705 : uset g_automatic_headlights "0"
+00:00:31.705 : uset g_blinker_auto_off "1"
+00:00:31.705 : uset g_cruise_control_smart "5.0"
+00:00:31.705 : uset g_cruise_control_grid "5.0"
+00:00:31.705 : uset g_adaptive_shift "0.0"
+00:00:31.705 : uset g_fuel_simulation "0"
+00:00:31.705 : uset g_hardcore_simulation "0"
+00:00:31.705 : uset g_reg_setting "reg_setting.usa"
+00:00:31.705 : uset g_brake_light_all "0"
+00:00:31.705 : uset g_use_speed_limiter "0"
+00:00:31.705 : uset g_hud_speed_warning "0"
+00:00:31.705 : uset g_hud_speed_limit "1"
+00:00:31.705 : uset g_axle_drop_auto "1"
+00:00:31.705 : uset g_engine_start_auto "1"
+00:00:31.705 : uset g_motor_brake_auto "0"
+00:00:31.705 : uset g_retarder_auto "0"
+00:00:31.705 : uset g_cabin_suspension_stiffness "1.0"
+00:00:31.705 : uset g_suspension_stiffness "1.0"
+00:00:31.705 : uset g_trailer_stability "0.5"
+00:00:31.705 : uset g_driveshaft_torque "0.0"
+00:00:31.705 : uset g_truck_stability "0.5"
+00:00:31.705 : uset g_mpg "0"
+00:00:31.705 : uset g_gallon "1"
+00:00:31.705 : uset g_psi "1"
+00:00:31.705 : uset g_fahrenheit "1"
+00:00:31.705 : uset g_pounds "lb_only"
+00:00:31.705 : uset g_mph "1"
+00:00:31.705 : uset g_road_events "1.0"
+00:00:31.705 : uset g_detours "1.0"
+00:00:31.705 : uset g_online_billboards "1"
+00:00:31.705 : uset g_name_localization_secondary "0"
+00:00:31.705 : uset g_name_localization "1"
+00:00:31.705 : uset g_lang_set "1"
+00:00:31.705 : uset g_lang "es_es"
+00:00:31.705 : uset g_cutscenes "1"
+00:00:31.705 : uset g_phys_mirrors "0"
+00:00:31.705 : uset g_world_map_zoom "7"
+00:00:31.705 : uset g_cargo_load_require_park_brake "0"
+00:00:31.705 : uset g_cargo_load_require_engine_off "1"
+00:00:31.705 : uset g_desktop_tour "0"
+00:00:31.705 : uset g_event_desktop_bcg_change "0"
+00:00:31.705 : uset g_event_desktop_bcg_restore "config"
+00:00:31.705 : uset g_last_event_desktop_bcg_change "1734307200"
+00:00:31.705 : uset g_show_always_wotr_event "0"
+00:00:31.705 : uset g_last_wotr_event_start "0"
+00:00:31.705 : uset g_multiplayer_backup_index "-1"
+00:00:31.705 : uset g_force_load_selector "0"
+00:00:31.705 : uset g_autoload_ignore_autosave "0"
+00:00:31.705 : uset g_start_in_truck "0"
+00:00:31.705 : uset g_park_brake_init "0"
+00:00:31.705 : uset g_trailer_advanced_coupling "0"
+00:00:31.705 : uset g_parking_difficulty "0"
+00:00:31.705 : uset g_simple_parking_doubles "1"
+00:00:31.705 : uset g_speed_warning "0"
+00:00:31.705 : uset g_voice_navigation_pack ""
+00:00:31.705 : uset g_voice_navigation "0"
+00:00:31.705 : uset g_job_distance "1.0"
+00:00:31.705 : uset g_job_distance_limit "-1.0"
+00:00:31.705 : uset g_income_factor "1.0"
+00:00:31.705 : uset g_currency "0"
+00:00:31.705 : uset g_bad_weather_factor "0.07"
+00:00:31.705 : uset g_truck_analysis_fold "0"
+00:00:31.706 : uset g_desktop_rnd "0"
+00:00:31.706 : uset g_desktop_bcg "config.event"
+00:00:31.706 : uset g_save_idx "1"
+00:00:31.706 : uset g_ui_map_align "1"
+00:00:31.706 : uset g_gps_routing_mode "0"
+00:00:31.706 : uset g_gps_navigation "3"
+00:00:31.706 : uset g_heavy_cargo_popup "1"
+00:00:31.706 : uset g_mirrors "1"
+00:00:31.706 : uset g_adviser_eta "1"
+00:00:31.706 : uset g_adviser_running_message "1"
+00:00:31.706 : uset g_adviser_auto_parking "1"
+00:00:31.706 : uset g_adviser_keep_hidden "0"
+00:00:31.706 : uset g_adviser "1"
+00:00:31.706 : uset g_desktop_tutorial "0"
+00:00:31.706 : uset g_tutorial "0"
+00:00:31.706 : uset g_fatigue "1"
+00:00:31.706 : uset g_time_zones "0"
+00:00:31.706 : uset g_police "1"
+00:00:31.706 : uset g_subtitles "0"
+00:00:31.706 : uset g_clock_24 "0"
+00:00:31.713 : [GET FILES] File /home/steam_profiles/53414E544F5359595954/controls.sii does not exist.
+00:00:31.713 : [GET FILES] File /home/steam_profiles/53414E544F5359595954/ffb_lut.sii does not exist.
+00:00:31.724 : [GET FILES] File /steam/profiles/53414E544F5359595954/quick_replies.sii does not exist.
+00:00:31.728 : [THINT] Reset progress of all hints
+00:00:31.728 : [THINT] Loading tutorial hint save data...
+00:00:31.728 : [GET FILES] File /steam/profiles/53414E544F5359595954/tutorial_hint_data.sii does not exist.
+00:00:31.729 : [THINT] Could not find tutorial hint save data (assuming it was not created yet).
+00:00:31.729 : [THINT] Reset progress of all hints
+00:00:31.729 : [THINT] Saving tutorial hint save data...
+00:00:31.729 : Set profile finished: 'SANTOSYYYT'
+00:00:31.729 : Profile type: PC_steam_cloud
+00:00:31.787 : New profile selected: 'SANTOSYYYT'
+00:00:31.818 : [THINT] Tutorial hint save data saved successfully.
+00:01:01.778 : [mods] Active 0 mods (local: 0, workshop: 0)
+00:01:01.778 : [ufs] mod pool: 0 packs, 0 files, 0 dirs
+00:01:02.317 : [inp] Device change detected
+00:01:02.598 : [inp] Initial evaluation
+00:01:02.598 : [inp] Classifying devices
+00:01:02.598 : [inp] Applying input.clutch.default
+00:01:02.598 : [inp] Applying input.look.default
+00:01:02.598 : [inp] Applying input.gearbox.updown.default
+00:01:02.598 : [inp] Applying input.gearbox.drive.default
+00:01:02.599 : [inp] Applying input.gearbox.hshifter.default
+00:01:02.599 : [inp] Applying input.gearbox.hshifter.switch.default
+00:01:02.599 : [inp] No steering axis found, fallback selection
+00:01:02.599 : [inp] Trying to find a valid combination
+00:01:02.599 : [inp] No combination found.
+00:01:02.599 : [inp] Applying input.steer.default
+00:01:02.599 : [inp] Applying input.pedals.default
+00:01:02.599 : [inp] Applying input.clutch.default
+00:01:02.599 : [inp] Applying input.look.default
+00:01:02.599 : [inp] Applying input.gearbox.updown.default
+00:01:02.599 : [inp] Applying input.gearbox.drive.default
+00:01:02.599 : [inp] Applying input.gearbox.hshifter.default
+00:01:02.599 : [inp] Applying input.gearbox.hshifter.switch.default
+00:01:05.297 : [inp] Looking for new devices
+00:01:08.297 : [inp] Looking for new devices
+00:01:09.118 : [inp] Applying input.steer.default
+00:01:09.118 : [inp] Applying input.pedals.default
+00:01:09.118 : [inp] Applying input.clutch.default
+00:01:09.118 : [inp] Applying input.look.default
+00:01:09.118 : [inp] Applying input.gearbox.updown.default
+00:01:09.118 : [inp] Applying input.gearbox.drive.default
+00:01:09.118 : [inp] Applying input.gearbox.hshifter.default
+00:01:09.118 : [inp] Applying input.gearbox.hshifter.switch.default
+00:01:09.118 : Disabling h-shifter selection, no controller
+00:01:13.028 : Wizard skipped.
+00:01:13.474 : game
+00:01:13.844 : <WARNING> [road_look] Ignoring obsolete attributes 'template_variants_right' and 'template_variants_left'. (us 0-2 country 3)
+00:01:13.844 : <WARNING> [road_look] Ignoring obsolete attributes 'template_variants_right' and 'template_variants_left'. (us 0-2 country 1)
+00:01:14.070 : <WARNING> Missing default icon for cargo 'battery'.
+00:01:14.071 : <WARNING> Missing default icon for cargo 'chem_granule'.
+00:01:14.071 : <WARNING> Missing default icon for cargo 'ethanol'.
+00:01:14.072 : <WARNING> Missing default icon for cargo 'mat_handler'.
+00:01:14.072 : <WARNING> Missing default icon for cargo 'sulfur'.
+00:01:14.137 : Collecting Vehicle definitions...
+00:01:14.149 : Loaded traffic trailers of type 'truck_semi': 33
+00:01:14.152 : Loaded traffic trailers of type 'truck_long': 5
+00:01:14.154 : Loaded traffic trailers of type 'train_cargo': 21
+00:01:14.158 : Loaded traffic trailers of type 'car': 23
+00:01:14.159 : Loaded traffic trailers of type 'bus': 0
+00:01:14.165 : <WARNING> [traffic_trailer] Nameless variant detected and renamed to: 'trailer.tractor.variant0'
+00:01:14.165 : <WARNING> [traffic_trailer] Nameless variant detected and renamed to: 'trailer.tractor.variant1'
+00:01:14.170 : Loaded traffic trailers of type 'truck': 105
+00:01:14.173 : Loaded traffic trailers of type 'tram': 34
+00:01:14.175 : Loaded traffic trailers of type 'train': 18
+00:01:14.179 : Loaded traffic trailers of type 'special': 16
+00:01:14.183 : Loaded traffic vehicles of type 'car': 45
+00:01:14.186 : Loaded traffic vehicles of type 'car_custom': 37
+00:01:14.189 : Loaded traffic vehicles of type 'truck': 33
+00:01:14.192 : Loaded traffic vehicles of type 'truck_light': 36
+00:01:14.195 : Loaded traffic vehicles of type 'truck_medium': 7
+00:01:14.197 : Loaded traffic vehicles of type 'truck_heavy': 12
+00:01:14.199 : Loaded traffic vehicles of type 'truck_long': 11
+00:01:14.203 : Loaded traffic vehicles of type 'truck_custom': 47
+00:01:14.204 : Loaded traffic vehicles of type 'bus': 16
+00:01:14.205 : Loaded traffic vehicles of type 'bus_custom': 6
+00:01:14.206 : Loaded traffic vehicles of type 'tram': 14
+00:01:14.208 : Loaded traffic vehicles of type 'train': 5
+00:01:14.209 : Loaded traffic vehicles of type 'train_wire': 1
+00:01:14.209 : Loaded traffic vehicles of type 'train_custom': 1
+00:01:14.213 : Loaded traffic vehicles of type 'police': 42
+00:01:14.215 : Loaded traffic vehicles of type 'fire': 20
+00:01:14.217 : Loaded traffic vehicles of type 'medical': 22
+00:01:14.219 : Loaded traffic vehicles of type 'escort_front': 24
+00:01:14.220 : Loaded traffic vehicles of type 'escort_back': 2
+00:01:14.221 : Loaded traffic vehicles of type 'special': 5
+00:01:14.221 : Loaded addon hookups: 110
+00:01:14.221 : Linking cities with countries...
+00:01:14.232 : Collecting prefab descriptors...
+00:01:14.267 : Loading prefab descriptors...
+00:01:14.318 : Loading ferry connections...
+00:01:14.318 : Loading cargo trailer assignment...
+00:01:14.339 : Loading company cargo assignment...
+00:01:14.869 : [physx] @0: Starting server.
+00:01:14.869 : [physx] @0: Creating reporter.
+00:01:14.869 : [physx] @0: Created foundation version 1.0.0.
+00:01:14.869 : [physx] @0: Created physics version 3.4.3.
+00:01:14.869 : [physx] @0: Initialized extensions.
+00:01:14.869 : [physx] @0: Created CPU dispatcher with 2 threads and logical CPU affinities:
+00:01:14.869 : [physx] @0: CPU          0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15
+00:01:14.869 : [physx] @0: thread   0   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *
+00:01:14.869 : [physx] @0: thread   1   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *
+00:01:14.869 : [physx] @0: Created convex cooking.
+00:01:14.869 : [physx] @0: Created fast triangle cooking.
+00:01:14.869 : [physx] @0: Created optimal triangle cooking.
+00:01:14.870 : [physx] @0: Creating simulation filter.
+00:01:14.870 : [bullet] Starting server
+00:01:14.870 : [physx] @0: Creating debug draw.
+00:01:14.895 : [GET FILES] File /steam/profiles/53414E544F5359595954/album/landmarks.sii does not exist.
+00:01:14.898 : Map '/map/usa.mbd' loading started ....
+00:01:14.913 : <WARNING> Excessive sector boundary detected! (sec-0027+0002, [4772, 9669])
+00:01:15.005 : <WARNING> Unable to find 'city.twin_falls' for 'City' 0x357B60A829070001
+00:01:15.034 : <WARNING> Unable to find 'city.topeka' for 'City' 0x4C049D04B1E61969
+00:01:15.034 : <WARNING> Unable to find 'city.topeka' for 'City' 0x4C049D04C02617F8
+00:01:15.035 : <WARNING> Unable to find 'city.topeka' for 'City' 0x4C049D04F8A62C1E
+00:01:15.035 : <WARNING> Unable to find 'city.topeka' for 'City' 0x4C049D04FAE62EED
+00:01:15.037 : <WARNING> Unable to find 'city.st_joseph' for 'City' 0x57905370FF940000
+00:01:15.037 : <WARNING> Unable to find 'city.omaha' for 'City' 0x5242534D0381481F
+00:01:15.038 : <WARNING> Unable to find 'city.omaha' for 'City' 0x5829ECD9DC230000
+00:01:15.040 : <WARNING> Unable to find 'city.omaha' for 'City' 0x4C8BBB6C80C10000
+00:01:15.040 : <WARNING> Unable to find 'city.omaha' for 'City' 0x4C8BBB84F6010000
+00:01:15.041 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x52CB4CD2A281136C
+00:01:15.041 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x558B674351A30001
+00:01:15.042 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x5829EB272C230001
+00:01:15.042 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x5829EC30C8A30000
+00:01:15.042 : <WARNING> Unable to find 'city.omaha' for 'City' 0x5829EC599BA30000
+00:01:15.042 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x5829ECBEB7230000
+00:01:15.042 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x5829ED39D9A30000
+00:01:15.042 : <WARNING> Unable to find 'city.council_bluf' for 'City' 0x5829EDD110230000
+00:01:15.048 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF6173CD8820001
+00:01:15.048 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF6185DFB820001
+00:01:15.048 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF61F5E63820001
+00:01:15.048 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF61FEFAF020000
+00:01:15.049 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x505045F7CF0B028E
+00:01:15.050 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x4F7C98127330051D
+00:01:15.050 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFC279C094A
+00:01:15.050 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFEDD9C0D6B
+00:01:15.051 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFC861C0FC9
+00:01:15.052 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFCE49C186A
+00:01:15.052 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFD731C1CEE
+00:01:15.052 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFD7D1C185B
+00:01:15.052 : <WARNING> Unable to find 'city.pittsburg' for 'City' 0x5007ADFF069C1ABF
+00:01:15.052 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133EC8585B978
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133EC9D05BF8F
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133ECC105BC85
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133EF2885BCCD
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133EFEE85BB43
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D34624EE9C0021
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D34625F99C003B
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x535C56483A9C0002
+00:01:15.053 : <WARNING> Unable to find 'city.joplin' for 'City' 0x598AE55D04020001
+00:01:15.055 : <WARNING> Unable to find 'city.joplin' for 'City' 0x52D133ECDC85C073
+00:01:15.057 : <WARNING> Unable to find 'city.fort_smith' for 'City' 0x53FD5206C50E0001
+00:01:15.059 : <WARNING> Unable to find 'city.idabel' for 'City' 0x4D5C0B3C0DD80001
+00:01:15.060 : <WARNING> Unable to find 'city.idabel' for 'City' 0x49713C201951A630
+00:01:15.060 : <WARNING> Unable to find 'city.idabel' for 'City' 0x499B8534CA910000
+00:01:15.060 : <WARNING> Unable to find 'city.idabel' for 'City' 0x499B85B4A9D10000
+00:01:15.060 : <WARNING> Unable to find 'city.idabel' for 'City' 0x499B8E08D0510000
+00:01:15.061 : <WARNING> Unable to find 'city.idabel' for 'City' 0x4D5C0668B3980001
+00:01:15.061 : <WARNING> Unable to find 'city.idabel' for 'City' 0x4E0E557016511AF2
+00:01:15.062 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4C865BDCBD010000
+00:01:15.062 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4C865F001B010000
+00:01:15.063 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4A7755EC26C20001
+00:01:15.065 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF619E33B020001
+00:01:15.065 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x4FF61B0BD0020001
+00:01:15.065 : <WARNING> Unable to find 'city.kansas_ci_ks' for 'City' 0x5A44886D7B8B0000
+00:01:15.065 : <WARNING> Unable to find 'city.kansas_ci_mo' for 'City' 0x5A44886E758B0001
+00:01:15.066 : <WARNING> Unable to find 'city.maryville' for 'City' 0x52D133EA3585159A
+00:01:15.067 : <WARNING> Unable to find 'city.fayetteville' for 'City' 0x4B790F74EC910000
+00:01:15.067 : <WARNING> Unable to find 'city.springdale' for 'City' 0x4B791034AE910000
+00:01:15.068 : <WARNING> Unable to find 'city.springdale' for 'City' 0x5534BA26D0960000
+00:01:15.068 : <WARNING> Unable to find 'city.springdale' for 'City' 0x5534BB89AB160000
+00:01:15.068 : <WARNING> Unable to find 'city.springdale' for 'City' 0x5534BCF751960000
+00:01:15.069 : <WARNING> Unable to find 'city.fayetteville' for 'City' 0x5589ADA05B960000
+00:01:15.070 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4E0E6BF457D10EDE
+00:01:15.070 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4E0E6BF45BD10F19
+00:01:15.070 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4E0E6BF497D10E9A
+00:01:15.070 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x4E0E6BF812910893
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x52A9AD7781960001
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana' for 'City' 0x55D0E4AF62960000
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x55D0E6FACB960000
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x55D0E83DEE160000
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x55D0EC16E1160000
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x55D0ED11A5960000
+00:01:15.071 : <WARNING> Unable to find 'city.texarkana_ar' for 'City' 0x55D0EF03EA960000
+00:01:15.072 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x57457AE191910B16
+00:01:15.072 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x58FBC4A8E3110000
+00:01:15.072 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x58FBCD2F5F110000
+00:01:15.074 : <WARNING> Unable to find 'city.longview_tx' for 'City' 0x3C0318C4C9440000
+00:01:15.074 : <WARNING> Unable to find 'city.longview_tx' for 'City' 0x3C322F980AC40001
+00:01:15.074 : <WARNING> Unable to find 'city.longview_tx' for 'City' 0x3F8C49ACDB810000
+00:01:15.075 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x58FBC6E9D5110000
+00:01:15.075 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x58FBD18813910000
+00:01:15.076 : <WARNING> Unable to find 'city.lufkin' for 'City' 0x3BFDBB9C28850000
+00:01:15.077 : <WARNING> Unable to find 'city.deridder' for 'City' 0x58FBC76A24110000
+00:01:15.077 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x2CB7AA286D410000
+00:01:15.077 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x3749944CDEC10000
+00:01:15.078 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x3F8C512C2E810000
+00:01:15.079 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x46BC259C3D170000
+00:01:15.079 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x46BC289C90970000
+00:01:15.079 : <WARNING> Unable to find 'city.beaumont' for 'City' 0x46BC2C6482970000
+00:01:15.083 : <WARNING> Unable to find 'city.harrison' for 'City' 0x4B940AA410910000
+00:01:15.084 : <WARNING> Unable to find 'city.harrison' for 'City' 0x56709C342F910000
+00:01:15.085 : <WARNING> Unable to find 'city.el_dorado' for 'City' 0x5543DD8FDEAF0000
+00:01:15.086 : <WARNING> Unable to find 'city.shreveport' for 'City' 0x57457AE24E11077B
+00:01:15.087 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x52CB4CD0D101259D
+00:01:15.087 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x52CB4CD1DB812649
+00:01:15.087 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x52CB4CD27381247B
+00:01:15.088 : <WARNING> Unable to find 'city.kirksville' for 'City' 0x5796768E9E120292
+00:01:15.088 : <WARNING> Unable to find 'city.kirksville' for 'City' 0x598B68BD69B00000
+00:01:15.088 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x5ACC0D0F7D810000
+00:01:15.091 : <WARNING> Unable to find 'city.el_dorado' for 'City' 0x5235B5DAA6160001
+00:01:15.091 : <WARNING> Unable to find 'city.monroe' for 'City' 0x57457AE01A1170B5
+00:01:15.092 : <WARNING> Unable to find 'city.monroe' for 'City' 0x5765D19CEF3B0001
+00:01:15.096 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x52CB4CD10A8128E8
+00:01:15.096 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x52CB4CD21E012814
+00:01:15.096 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x52CB4CD3FF012C9F
+00:01:15.097 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x5ACC0E1817810000
+00:01:15.097 : <WARNING> Unable to find 'city.ottumwa' for 'City' 0x5ACC0E90F9010000
+00:01:15.101 : <WARNING> Unable to find 'city.el_dorado' for 'City' 0x51BCAFE342110000
+00:01:15.102 : <WARNING> Unable to find 'city.monroe' for 'City' 0x58FBCE9B46910000
+00:01:15.103 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB148B0B0000
+00:01:15.103 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB16D78B0001
+00:01:15.104 : <WARNING> Unable to find 'city.quincy' for 'City' 0x56CD0FB83F140219
+00:01:15.104 : <WARNING> Unable to find 'city.quincy' for 'City' 0x56CD2EAD84140000
+00:01:15.106 : <WARNING> Unable to find 'city.quincy' for 'City' 0x612F70DC501D0001
+00:01:15.106 : <WARNING> Unable to find 'city.quincy' for 'City' 0x612F74FF7D9D0001
+00:01:15.106 : <WARNING> Unable to find 'city.quincy' for 'City' 0x612FF0A9859D0001
+00:01:15.106 : <WARNING> Unable to find 'city.quincy' for 'City' 0x61448EAB559D0000
+00:01:15.108 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x52CB4CD162812C01
+00:01:15.108 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x594BF07E1F8F0000
+00:01:15.108 : <WARNING> Unable to find 'city.burlingto_ia' for 'City' 0x5A6DC835F08C0000
+00:01:15.109 : <WARNING> Unable to find 'city.peoria' for 'City' 0x617A5D2CFC1C0001
+00:01:15.110 : <WARNING> Unable to find 'city.davenport' for 'City' 0x52CB4CD04701241C
+00:01:15.110 : <WARNING> Unable to find 'city.davenport' for 'City' 0x52CB4CD078812B8E
+00:01:15.110 : <WARNING> Unable to find 'city.davenport' for 'City' 0x52CB4CD0A4012066
+00:01:15.110 : <WARNING> Unable to find 'city.davenport' for 'City' 0x52CB4CD33B0123E7
+00:01:15.110 : <WARNING> Unable to find 'city.davenport' for 'City' 0x52CB4CD341812445
+00:01:15.111 : <WARNING> Unable to find 'city.davenport' for 'City' 0x58540BC0B78F00BF
+00:01:15.111 : <WARNING> Unable to find 'city.davenport' for 'City' 0x598B2D04F88D0001
+00:01:15.111 : <WARNING> Unable to find 'city.davenport' for 'City' 0x598B3048878D0000
+00:01:15.111 : <WARNING> Unable to find 'city.davenport' for 'City' 0x598B30F0850D0000
+00:01:15.111 : <WARNING> Unable to find 'city.davenport' for 'City' 0x598B319AF40D0000
+00:01:15.112 : <WARNING> Unable to find 'city.davenport' for 'City' 0x5C0A97A6C1810000
+00:01:15.112 : <WARNING> Unable to find 'city.moline' for 'City' 0x5CFDE87DCA8B0E0D
+00:01:15.113 : <WARNING> Unable to find 'city.moline' for 'City' 0x6057EA4E42930000
+00:01:15.113 : <WARNING> Unable to find 'city.moline' for 'City' 0x6057EAC504130000
+00:01:15.115 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC0599C7810000
+00:01:15.115 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC05BC1D010000
+00:01:15.115 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC0617FF010000
+00:01:15.116 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC068BDC010000
+00:01:15.116 : <WARNING> Unable to find 'city.davenport' for 'City' 0x5AFB768A252B0001
+00:01:15.117 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x52CB4CD14D81083D
+00:01:15.117 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x52CB4CD1D28108FA
+00:01:15.117 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x52CB4CD31F0108FB
+00:01:15.117 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x52CB4CD3DB0106D8
+00:01:15.119 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x55B0A848628F0000
+00:01:15.119 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC04C0B4010000
+00:01:15.119 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC04F68B010000
+00:01:15.119 : <WARNING> Unable to find 'city.dubuque' for 'City' 0x5ACC0793B6810000
+00:01:15.122 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB15458B0007
+00:01:15.122 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB159C8B0008
+00:01:15.122 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB15C68B000B
+00:01:15.122 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB16500B0004
+00:01:15.122 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x5348961E36A60001
+00:01:15.122 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x5348982BBEA60000
+00:01:15.122 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x53489859BAA60000
+00:01:15.122 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x534899E094A60000
+00:01:15.123 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x53B5B905C8260000
+00:01:15.123 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x53B5BAB066A60000
+00:01:15.123 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x56DE2E50BB260000
+00:01:15.123 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x59684E825A260000
+00:01:15.124 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x60D6C287578B0000
+00:01:15.124 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x60D6C2C7530B0000
+00:01:15.124 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x60D6C2ECE30B0000
+00:01:15.124 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x6217FD3F27840000
+00:01:15.125 : <WARNING> Unable to find 'city.poplar_bluff' for 'City' 0x52D133EFAC05696F
+00:01:15.126 : <WARNING> Unable to find 'city.st_louis' for 'City' 0x52F7EB16710B0003
+00:01:15.126 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x534898B0E4260000
+00:01:15.127 : <WARNING> Unable to find 'city.east_st_loui' for 'City' 0x59E5949FAF260001
+00:01:15.129 : <WARNING> Unable to find 'city.moline' for 'City' 0x5AD6880285A60001
+00:01:15.130 : <WARNING> Unable to find 'city.peoria' for 'City' 0x617F1C82BE9C0000
+00:01:15.131 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5A78B141CCA60000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5D5F8AAA65B80000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5D5F8B3123380000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5EBC2B605AB80000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5EBC2BDF10380000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5EBC2C9DC0380000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x5ECC8053AF120001
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x60E686477CB80000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x60E687B106380000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x60E6897700380000
+00:01:15.132 : <WARNING> Unable to find 'city.rockford' for 'City' 0x60EA6F914B0B0001
+00:01:15.134 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x597BC6C977380000
+00:01:15.134 : <WARNING> Unable to find 'city.marion' for 'City' 0x5AEBCBA016C10000
+00:01:15.134 : <WARNING> Unable to find 'city.marion' for 'City' 0x5AEC4679DCC10000
+00:01:15.134 : <WARNING> Unable to find 'city.marion' for 'City' 0x5AEC46F103410000
+00:01:15.137 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x52D133ED40057A46
+00:01:15.138 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x597BC23CB4380000
+00:01:15.138 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x597BC62811B80000
+00:01:15.138 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x59AFE11E6A040000
+00:01:15.138 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x59AFE1B784040000
+00:01:15.138 : <WARNING> Unable to find 'city.cape_girarde' for 'City' 0x59DF5B14AC020001
+00:01:15.144 : <WARNING> Unable to find 'city.marysville' for 'City' 0x4BB85ED047540052
+00:01:15.144 : <WARNING> Unable to find 'city.marysville' for 'City' 0x4DCCA758A5940000
+00:01:15.144 : <WARNING> Unable to find 'city.marysville' for 'City' 0x4DCD5D9061D40000
+00:01:15.145 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x54D30C94C4810066
+00:01:15.146 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x55B5573DD8BA0000
+00:01:15.147 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB7F5D33DBA0001
+00:01:15.147 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB7F8375CBA0000
+00:01:15.148 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB7F9508E3A0000
+00:01:15.148 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB874D3093A0000
+00:01:15.151 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB7FA81FD3A0000
+00:01:15.151 : <WARNING> Unable to find 'city.sioux_city' for 'City' 0x5AB7FD2C8CBA0000
+00:01:15.152 : <WARNING> Unable to find 'city.marysville' for 'City' 0x4B0B662817540001
+00:01:15.152 : <WARNING> Unable to find 'city.lincoln' for 'City' 0x52A3E0825BB90254
+00:01:15.158 : <WARNING> Unable to find 'city.wichita_fall' for 'City' 0x45A5D83CEBA3022C
+00:01:15.160 : <WARNING> Unable to find 'city.phillipsburg' for 'City' 0x4F5E704E31040000
+00:01:15.163 : <WARNING> Unable to find 'city.lawton' for 'City' 0x499B6CB4B9D10001
+00:01:15.166 : <WARNING> Unable to find 'city.phillipsburg' for 'City' 0x4D04DFC090440001
+00:01:15.166 : <WARNING> Unable to find 'city.mccook' for 'City' 0x52422A6C2B010DCE
+00:01:15.173 : <WARNING> Unable to find 'city.mccook' for 'City' 0x52422A6D6D8119FF
+00:01:15.174 : <WARNING> Unable to find 'city.mccook' for 'City' 0x5242AB56A7010000
+00:01:15.176 : <WARNING> Unable to find 'city.burlington' for 'City' 0x3301E884BE858E66
+00:01:15.176 : <WARNING> Unable to find 'city.burlington' for 'City' 0x357B5FE8C7870001
+00:01:15.176 : <WARNING> Unable to find 'city.burlington' for 'City' 0x38CCDD3005850001
+00:01:15.176 : <WARNING> Unable to find 'city.burlington' for 'City' 0x38CCE39CFD450001
+00:01:15.176 : <WARNING> Unable to find 'city.burlington' for 'City' 0x38E4FA70768B0000
+00:01:15.179 : <WARNING> Unable to find 'city.sterling' for 'City' 0x35D4A2F0F5C20000
+00:01:15.186 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3C2192205D630554
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3F77BCE44A630001
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3F77BEA42D230001
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3F8C495896410000
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3FA135CC8FE30000
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3FB5A1B8B2810000
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3FB5A2182BC10000
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3FB5A4A036010000
+00:01:15.187 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x3FD16E9CD9230000
+00:01:15.188 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x4775F33087970000
+00:01:15.188 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x485CEBC0DA810000
+00:01:15.188 : <WARNING> Unable to find 'city.dalhart' for 'City' 0x48D6F55007230000
+00:01:15.189 : <WARNING> Unable to find 'city.guymon' for 'City' 0x4D2903B422910001
+00:01:15.191 : <WARNING> Unable to find 'city.lubbock' for 'City' 0x43B107B460EC0674
+00:01:15.191 : <WARNING> Unable to find 'city.lubbock' for 'City' 0x43B107B493AC0AB1
+00:01:15.195 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215A8A00143D9
+00:01:15.195 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215A8A6810684
+00:01:15.197 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215A9E1810FCD
+00:01:15.198 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215AA8B8143C8
+00:01:15.198 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215AAA2810F56
+00:01:15.198 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215AAC7013ABB
+00:01:15.199 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215AB77810CF0
+00:01:15.199 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x524215ABCB810BD0
+00:01:15.199 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x5250868A4C010000
+00:01:15.199 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x52510D8E31810000
+00:01:15.199 : <WARNING> Unable to find 'city.sidney_ne' for 'City' 0x525DD164BE980001
+00:01:15.202 : <WARNING> Unable to find 'city.tucumcari' for 'City' 0x5975F15C20C20000
+00:01:15.202 : <WARNING> Unable to find 'city.tucumcari' for 'City' 0x5F312E5FD9240001
+00:01:15.203 : <WARNING> Unable to find 'city.tucumcari' for 'City' 0x595B6CD7731A05BE
+00:01:15.205 : <WARNING> Unable to find 'city.clovis' for 'City' 0x62A1815F9C30000
+00:01:15.205 : <WARNING> Unable to find 'city.clovis' for 'City' 0x73EE95417970000
+00:01:15.206 : <WARNING> Unable to find 'city.hobbs' for 'City' 0x62A180C30F30000
+00:01:15.207 : <WARNING> Unable to find 'city.odessa' for 'City' 0x4327D4009B410121
+00:01:15.208 : <WARNING> Unable to find 'city.cheyenne' for 'City' 0x3A5C079CB1D11105
+00:01:15.212 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x5241FE69DE81066B
+00:01:15.213 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x5241FE6A55010672
+00:01:15.214 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x5241FE6AE5810A00
+00:01:15.214 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x5241FE6B2D810F89
+00:01:15.215 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x5241FE6BA0810AE7
+00:01:15.216 : <WARNING> Unable to find 'city.scottsbluff' for 'City' 0x565FCCA476810000
+00:01:15.220 : <WARNING> Unable to find 'city.raton' for 'City' 0x62A182644130000
+00:01:15.220 : <WARNING> Unable to find 'city.raton' for 'City' 0x7E0102B37850056
+00:01:15.222 : <WARNING> Unable to find 'city.raton' for 'City' 0x48B6F2D0D8A30000
+00:01:15.222 : <WARNING> Unable to find 'city.raton' for 'City' 0x48B6F32CAFE30000
+00:01:15.222 : <WARNING> Unable to find 'city.carlsbad_nm' for 'City' 0x62A180AEA830000
+00:01:15.222 : <WARNING> Unable to find 'city.artesia' for 'City' 0x72C79B6E4B20000
+00:01:15.225 : <WARNING> Unable to find 'city.fort_collins' for 'City' 0x39B860A482450A4C
+00:01:15.225 : <WARNING> Unable to find 'city.cheyenne' for 'City' 0x3A5C079C1DD12758
+00:01:15.226 : <WARNING> Unable to find 'city.cheyenne' for 'City' 0x3A5C079C7351204C
+00:01:15.227 : <WARNING> Unable to find 'city.cheyenne' for 'City' 0x3B96E7C05C110000
+00:01:15.227 : <WARNING> Unable to find 'city.cheyenne' for 'City' 0x3DB5DCCC7BD10000
+00:01:15.232 : <WARNING> Unable to find 'city.las_cruces' for 'City' 0x62A180036930000
+00:01:15.233 : <WARNING> Unable to find 'city.el_paso' for 'City' 0x374958202A010000
+00:01:15.235 : <WARNING> Unable to find 'city.el_paso' for 'City' 0x4872FAAC0FDB0000
+00:01:15.236 : <WARNING> Unable to find 'city.cody' for 'City' 0x457066387F910001
+00:01:15.237 : <WARNING> Unable to find 'city.durango' for 'City' 0x33AE11E0165F0336
+00:01:15.238 : <WARNING> Unable to find 'city.durango' for 'City' 0x39E81224848B0001
+00:01:15.238 : <WARNING> Unable to find 'city.durango' for 'City' 0x39E812E4C28B0000
+00:01:15.238 : <WARNING> Unable to find 'city.durango' for 'City' 0x39E8132487CB0000
+00:01:15.239 : <WARNING> Unable to find 'city.rangely' for 'City' 0x351CD9B407C50001
+00:01:15.239 : <WARNING> Unable to find 'city.rangely' for 'City' 0x351CDAA066850000
+00:01:15.239 : <WARNING> Unable to find 'city.rangely' for 'City' 0x351CDB4C0D050000
+00:01:15.241 : <WARNING> Unable to find 'city.grand_juncti' for 'City' 0x419D3ECCFD870000
+00:01:15.241 : <WARNING> Unable to find 'city.vernal' for 'City' 0x28B9191CC9D20000
+00:01:15.241 : <WARNING> Unable to find 'city.vernal' for 'City' 0x28B95250BD120000
+00:01:15.242 : <WARNING> Unable to find 'city.vernal' for 'City' 0x28B917FC87120001
+00:01:15.242 : <WARNING> Unable to find 'city.vernal' for 'City' 0x28B9198818520000
+00:01:15.242 : <WARNING> Unable to find 'city.vernal' for 'City' 0x2A86355CC4450001
+00:01:15.242 : <WARNING> Unable to find 'city.vernal' for 'City' 0x302897584D470000
+00:01:15.245 : <WARNING> Unable to find 'city.evanston' for 'City' 0x3EA350DC050E0001
+00:01:15.246 : <WARNING> Unable to find 'city.evanston' for 'City' 0x3EA3536094CE0000
+00:01:15.246 : <WARNING> Unable to find 'city.evanston' for 'City' 0x3EA353D8A8CE0000
+00:01:15.246 : <WARNING> Unable to find 'city.evanston' for 'City' 0x3EA35498160E0000
+00:01:15.251 : <WARNING> Unable to find 'city.ogden' for 'City' 0x3EA3AC0C1C4E0001
+00:01:15.251 : <WARNING> Unable to find 'city.ogden' for 'City' 0x3EA3AD44F08E0000
+00:01:15.251 : <WARNING> Unable to find 'city.ogden' for 'City' 0x3EA3B2AC13CE0000
+00:01:15.251 : <WARNING> Unable to find 'city.ogden' for 'City' 0x3EA3B340BF0E0000
+00:01:15.253 : <WARNING> Unable to find 'city.logan' for 'City' 0x28B91464CCD20001
+00:01:15.254 : <WARNING> Unable to find 'city.ogden' for 'City' 0x2B08125C98080001
+00:01:15.254 : <WARNING> Unable to find 'city.logan' for 'City' 0x35692FA494D10000
+00:01:15.255 : <WARNING> Unable to find 'city.pocatello' for 'City' 0x3302ADF84B8757E8
+00:01:15.255 : <WARNING> Unable to find 'city.pocatello' for 'City' 0x3302ADF8AAC757FF
+00:01:15.256 : <WARNING> Unable to find 'city.butte' for 'City' 0x42DD66BC0351724F
+00:01:15.257 : <WARNING> Unable to find 'city.butte' for 'City' 0x42DD66BC6A51720A
+00:01:15.257 : <WARNING> Unable to find 'city.butte' for 'City' 0x42DD66BC8A5171DB
+00:01:15.258 : <WARNING> Unable to find 'city.grangeville' for 'City' 0x33154A180E080001
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x33D547DCEA490FA1
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B5D0076470001
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B61ACA2C70001
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B61D844070000
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B62B0C5870001
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B62F015C70000
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B632C5FC70000
+00:01:15.260 : <WARNING> Unable to find 'city.coeur_dalene' for 'City' 0x357B649CDCC70001
+00:01:15.262 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x3302ADF469C715E1
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F000D8870000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F080AF070000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F150C5C70000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F1AC3C870000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F1E431870000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F208A3870000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F23420070000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F2BC6F470000
+00:01:15.263 : <WARNING> Unable to find 'city.sandpoint' for 'City' 0x4564F30413870000
+00:01:15.264 : <WARNING> Unable to find 'city.nampa' for 'City' 0x34C55B50BA9A0E59
+00:01:15.264 : <WARNING> Unable to find 'city.boise' for 'City' 0x355B38EC92870392
+00:01:15.264 : <WARNING> Unable to find 'city.nampa' for 'City' 0x357B6CD027470001
+00:01:15.267 : <WARNING> Unable to find 'city.nampa' for 'City' 0x3671BD340CD20000
+00:01:15.269 : <WARNING> Unable to find 'city.spokane' for 'City' 0x27F9F7201A45022E
+00:01:15.270 : <WARNING> Unable to find 'city.spokane' for 'City' 0x2CF9E6007F450001
+00:01:15.280 : <WARNING> Unable to find 'city.nampa' for 'City' 0x34C55B5073DA101C
+00:01:15.281 : <WARNING> Unable to find 'city.ontario' for 'City' 0x75C146BF1E30001
+00:01:15.281 : <WARNING> Unable to find 'city.ontario' for 'City' 0x24F55000AE880001
+00:01:15.300 : <WARNING> Unable to find 'city.pendleton' for 'City' 0x23F6F0A848070001
+00:01:15.410 : <WARNING> Unable to find 'city.portland' for 'City' 0x24F5778878420000
+00:01:15.410 : <WARNING> Unable to find 'city.portland' for 'City' 0x26AA925866020000
+00:01:15.410 : <WARNING> Unable to find 'city.portland' for 'City' 0x27DDB6CCDB45003E
+00:01:15.410 : <WARNING> Unable to find 'city.portland' for 'City' 0x2839FDAC56C206E7
+00:01:15.411 : <WARNING> Unable to find 'city.portland' for 'City' 0x2893A3900F420000
+00:01:15.411 : <WARNING> Unable to find 'city.portland' for 'City' 0x29876D745D020000
+00:01:15.411 : <WARNING> Unable to find 'city.vancouver' for 'City' 0x2A45803838820000
+00:01:15.411 : <WARNING> Unable to find 'city.vancouver' for 'City' 0x2A700CB48C020000
+00:01:15.412 : <WARNING> Unable to find 'city.portland' for 'City' 0x3E4D2B1C9B580000
+00:01:15.412 : <WARNING> Unable to find 'city.portland' for 'City' 0x3E4D2C20E8180000
+00:01:15.412 : <WARNING> Unable to find 'city.portland' for 'City' 0x3E4FA804DA580000
+00:01:15.412 : <WARNING> Unable to find 'city.portland' for 'City' 0x3F46E05C6F180000
+00:01:15.450 : <WARNING> Unable to find 'city.portland' for 'City' 0x24F572E844020000
+00:01:15.450 : <WARNING> Unable to find 'city.portland' for 'City' 0x24F574841A020000
+00:01:15.451 : <WARNING> Unable to find 'city.portland' for 'City' 0x38F400B8B5C70000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x75C144C9FB30001
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x24FA935884C50000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x24FA937CC2850000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x24FA9380DC050000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x2864AF9083850000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x2864AFD0A5050000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x2864B0042C450000
+00:01:15.452 : <WARNING> Unable to find 'city.astoria' for 'City' 0x2A46BCB0F1050001
+00:01:15.453 : <WARNING> Unable to find 'city.longview' for 'City' 0x2D0A1260E8450001
+00:01:15.492 : <WARNING> Unable to find 'city.medford' for 'City' 0x75C148E6D830001
+00:01:15.492 : <WARNING> Unable to find 'city.medford' for 'City' 0x24FA236CFAC40000
+00:01:15.494 : <WARNING> Unable to find 'city.astoria' for 'City' 0x27BC05DC15CE06F4
+00:01:15.786 : Map base sectors successfully loaded.
+00:01:15.786 : Map loaded
+00:01:15.853 : Loading save. Type: 0, slot: 0, path: <MEMFILE><UFS>/steam/profiles/53414E544F5359595954/save/autosave/game.sii
+00:01:15.855 : <WARNING> Ignoring obsolete attribute 'stored_tutorial_state' of unit '.C0.33.4083.0000022B' (of type 'economy').
+00:01:15.856 : <WARNING> Ignoring obsolete attribute 'sleeping_count' of unit '.70.F9.4127.0000022B' (of type 'player').
+00:01:15.871 : <ERROR> [unit] The unit 'company.volatile.x_work.x_work' of type 'company' has dangling pointer (to 'company.permanent.x_work') in the attribute named 'permanent_data'.
+00:01:15.871 : <ERROR> [unit] The unit 'company.volatile.x_post.x_post' of type 'company' has dangling pointer (to 'company.permanent.x_post') in the attribute named 'permanent_data'.
+00:01:15.871 : <ERROR> [unit] The unit 'company.volatile.x_mountain.x_mountain' of type 'company' has dangling pointer (to 'company.permanent.x_mountain') in the attribute named 'permanent_data'.
+00:01:15.871 : <ERROR> [unit] The unit 'company.volatile.x_market.x_market' of type 'company' has dangling pointer (to 'company.permanent.x_market') in the attribute named 'permanent_data'.
+00:01:15.871 : <ERROR> [unit] The unit 'company.volatile.x_choco.x_choco' of type 'company' has dangling pointer (to 'company.permanent.x_choco') in the attribute named 'permanent_data'.
+00:01:15.871 : <WARNING> [unit] The pointer to 'company.permanent.x_work' looks like dangling pointer.
+00:01:15.871 : <WARNING> [unit] The pointer to 'company.permanent.x_post' looks like dangling pointer.
+00:01:15.871 : <WARNING> [unit] The pointer to 'company.permanent.x_mountain' looks like dangling pointer.
+00:01:15.871 : <WARNING> [unit] The pointer to 'company.permanent.x_market' looks like dangling pointer.
+00:01:15.871 : <WARNING> [unit] The pointer to 'company.permanent.x_choco' looks like dangling pointer.
+00:01:15.875 : Route data generation started.
+00:01:15.978 : Route data generation finished.
+00:01:15.978 : Economy reset - save version changed, assuming map mismatch
+00:01:15.981 : Economy reset - at least one referenced object is missing
+00:01:15.986 : Economy reset - company mismatch
+00:01:16.011 : Road network navigation caching started.
+00:01:16.495 : Generate navigation data takes 428 ms.
+00:01:16.598 : Current profile saved.
+00:01:16.983 : Garage update started.
+00:01:17.048 : Garage update finished.
+00:01:17.192 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:01:17.316 : Desktop screen config switched to 'truck'
+00:01:17.340 : Current profile saved.
+00:01:17.524 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:01:17.904 : Incompatible save game loaded.
+00:01:28.228 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:28.228 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:47.015 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:47.015 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:48.438 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:48.438 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:49.687 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:49.687 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:50.843 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:50.843 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:52.025 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:52.025 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:54.657 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:54.658 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:55.729 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:55.729 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:56.477 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:56.477 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:58.183 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:58.184 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:01:59.192 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:01:59.193 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:00.368 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:00.368 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:01.221 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:01.221 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:03.560 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:03.560 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:05.170 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:05.170 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:09.723 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:09.723 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:12.627 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:12.627 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:13.541 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE353627851686
+00:02:13.541 : <ERROR> Failed to find prefab 0x36B80A6022450001 for service item 0x63BE35364A051688
+00:02:19.894 : [actor] Initialized at [-105009.0;8.0;15962.6]
+00:02:19.997 : Game save completed
+00:02:30.631 : [used_vehicles] 15 used truck offers have been generated (15 offers valid)
+00:02:30.649 : [THINT] Force completed and archived hint hint.engine.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.engine.d
+00:02:30.649 : [THINT] Force completed and archived hint hint.ignition.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.driv_arc.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.driv_auto.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.driv_seq.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.driv_hshift.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.depot_deliv.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.fin_deliv.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.fin_deliv2.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.wipers.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.cam_int.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.cam_ext.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.zoom.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.indicators.a
+00:02:30.649 : [THINT] Force completed and archived hint hint.world_map.a
+00:02:30.650 : [THINT] Showing hint hint.photo_trophy.a
+00:02:33.789 : [THINT] Dismissed hint hint.photo_trophy.a
+00:02:34.799 : [THINT] Showing hint hint.pause.a
+00:02:57.743 : [THINT] Dismissed hint hint.pause.a
+00:02:58.756 : [THINT] Showing hint hint.lights.a
+00:03:27.287 : [THINT] Canceled hint hint.lights.a
+00:03:29.291 : [THINT] Showing hint hint.photo_trophy.a
+00:03:40.496 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.vol_ew240emh' definition, abort loading cargo on trailer: 'traffic.trailer.scs_lowboy.volvo_ce' with chassis model: '/vehicle/trailer/scs_lowboy/ch_3_lod0.pmd'
+00:03:47.699 : [THINT] Dismissed hint hint.photo_trophy.a
+00:03:48.844 : [THINT] Showing hint hint.pause.a
+00:03:52.973 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:03:53.229 : Current profile saved.
+00:04:23.516 : [THINT] Canceled and archived hint hint.pause.a
+00:04:25.542 : [THINT] Showing hint hint.photo_trophy.a
+00:05:19.823 : [THINT] Canceled hint hint.photo_trophy.a
+00:07:24.359 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:07:24.430 : Current profile saved.
+00:07:35.481 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:07:35.532 : Current profile saved.
+00:07:40.498 : Game save completed
+00:09:23.955 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.jcb_th540180' definition, abort loading cargo on trailer: 'traffic.trailer.scs_lowboy.jcb' with chassis model: '/vehicle/trailer/scs_lowboy/ch_3_lod0.pmd'
+00:10:02.763 : [gate_item_trigger] Activated gate item trigger at [-104395.5;12.0;17354.7]
+00:10:02.764 : Nothing to activate
+00:10:02.792 : Nothing to activate
+00:10:02.821 : Nothing to activate
+00:10:02.848 : Nothing to activate
+00:10:02.876 : Nothing to activate
+00:10:02.903 : Nothing to activate
+00:10:02.931 : Nothing to activate
+00:10:02.961 : Nothing to activate
+00:11:08.903 : Nothing to activate
+00:11:08.927 : Nothing to activate
+00:11:08.954 : Nothing to activate
+00:11:08.977 : Nothing to activate
+00:11:09.005 : Nothing to activate
+00:11:09.030 : Nothing to activate
+00:11:09.649 : Nothing to activate
+00:11:09.676 : Nothing to activate
+00:11:09.702 : Nothing to activate
+00:11:10.058 : Nothing to activate
+00:11:10.083 : Nothing to activate
+00:11:10.110 : Nothing to activate
+00:11:10.137 : Nothing to activate
+00:11:10.474 : Nothing to activate
+00:11:10.499 : Nothing to activate
+00:11:10.754 : Nothing to activate
+00:11:10.779 : Nothing to activate
+00:11:10.805 : Nothing to activate
+00:11:11.141 : Nothing to activate
+00:11:11.167 : Nothing to activate
+00:11:11.508 : Nothing to activate
+00:11:11.535 : Nothing to activate
+00:11:11.561 : Nothing to activate
+00:11:11.717 : Nothing to activate
+00:11:11.743 : Nothing to activate
+00:11:11.769 : Nothing to activate
+00:11:11.921 : Nothing to activate
+00:11:11.945 : Nothing to activate
+00:11:11.971 : Nothing to activate
+00:11:12.096 : Nothing to activate
+00:11:12.122 : Nothing to activate
+00:11:12.146 : Nothing to activate
+00:11:12.249 : Nothing to activate
+00:11:12.275 : Nothing to activate
+00:11:12.299 : Nothing to activate
+00:11:12.326 : Nothing to activate
+00:11:12.452 : Nothing to activate
+00:11:12.478 : Nothing to activate
+00:11:12.504 : Nothing to activate
+00:11:12.629 : Nothing to activate
+00:11:12.655 : Nothing to activate
+00:11:12.678 : Nothing to activate
+00:11:12.705 : Nothing to activate
+00:11:13.088 : Nothing to activate
+00:11:13.113 : Nothing to activate
+00:11:13.138 : Nothing to activate
+00:11:13.290 : Nothing to activate
+00:11:13.314 : Nothing to activate
+00:11:13.340 : Nothing to activate
+00:11:13.467 : Nothing to activate
+00:11:13.493 : Nothing to activate
+00:11:13.519 : Nothing to activate
+00:11:13.543 : Nothing to activate
+00:11:13.673 : Nothing to activate
+00:11:13.698 : Nothing to activate
+00:11:13.724 : Nothing to activate
+00:11:13.748 : Nothing to activate
+00:11:14.107 : Nothing to activate
+00:11:14.132 : Nothing to activate
+00:11:14.158 : Nothing to activate
+00:11:14.183 : Nothing to activate
+00:11:14.314 : Nothing to activate
+00:11:14.340 : Nothing to activate
+00:11:14.364 : Nothing to activate
+00:11:14.467 : Nothing to activate
+00:11:14.493 : Nothing to activate
+00:11:14.519 : Nothing to activate
+00:11:14.543 : Nothing to activate
+00:11:15.818 : Nothing to activate
+00:11:15.844 : Nothing to activate
+00:11:15.870 : Nothing to activate
+00:11:15.894 : Nothing to activate
+00:11:15.920 : Nothing to activate
+00:11:15.945 : Nothing to activate
+00:11:15.971 : Nothing to activate
+00:11:15.996 : Nothing to activate
+00:11:16.022 : Nothing to activate
+00:11:16.176 : Nothing to activate
+00:11:16.202 : Nothing to activate
+00:11:16.292 : Nothing to activate
+00:11:16.484 : Nothing to activate
+00:11:16.693 : Nothing to activate
+00:11:16.901 : Nothing to activate
+00:11:35.166 : [THINT] Showing hint hint.driv_arc.b
+00:11:45.573 : [THINT] Completed and archived hint hint.driv_arc.b
+00:11:54.518 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:11:54.656 : Current profile saved.
+00:12:29.136 : Enforcing 'floor_reflection: false' in '/model/ats_main_menu_garage/garage.pmd' scene - there are no parts to be customized for reflection.
+00:12:29.178 : Current profile saved.
+00:12:45.944 : Game save completed
+00:12:54.764 : quit
+00:12:54.809 : Game save completed
+00:12:55.160 : [physx] @29440: Destroying debug draw.
+00:12:55.162 : [physx] @0: Stopping server.
+00:12:55.163 : [physx] @0: Destroying simulation filter.
+00:12:55.163 : [physx] @0: Destroying optimal triangle cooking.
+00:12:55.163 : [physx] @0: Destroying fast triangle cooking.
+00:12:55.163 : [physx] @0: Destroying convex cooking.
+00:12:55.163 : [physx] @0: Destroying CPU dispatcher.
+00:12:55.164 : [physx] @0: Deinitializing extensions.
+00:12:55.164 : [physx] @0: Destroying physics.
+00:12:55.167 : [physx] @0: Destroying foundation.
+00:12:55.167 : [physx] @0: Destroying reporter.
+00:12:55.167 : [bullet] Stopping server
+00:12:55.214 : [sound] Sound library - shutdown.
+00:12:55.214 : [sound] Sound system - shutdown.
+00:12:55.580 : [sound] FMOD libraries released.
+00:12:55.964 : [net]  LOG INFO: Stopped
+00:12:55.982 : [hashfs] dlc_westernstar_57x.scs: Unmounted.
+00:12:55.982 : [hashfs] dlc_westernstar_5700xe.scs: Unmounted.
+00:12:55.983 : [hashfs] dlc_westernstar_49x.scs: Unmounted.
+00:12:55.983 : [hashfs] dlc_western.scs: Unmounted.
+00:12:55.983 : [hashfs] dlc_w900_tuning.scs: Unmounted.
+00:12:55.983 : [hashfs] dlc_volvo_vnr_e.scs: Unmounted.
+00:12:55.984 : [hashfs] dlc_volvo_vnl2025.scs: Unmounted.
+00:12:55.984 : [hashfs] dlc_volvo_vnl2018.scs: Unmounted.
+00:12:55.984 : [hashfs] dlc_volvo_vnl.scs: Unmounted.
+00:12:55.984 : [hashfs] dlc_volvo_construction.scs: Unmounted.
+00:12:55.985 : [hashfs] dlc_valentine.scs: Unmounted.
+00:12:55.985 : [hashfs] dlc_toys.scs: Unmounted.
+00:12:55.985 : [hashfs] dlc_stripes.scs: Unmounted.
+00:12:55.985 : [hashfs] dlc_steampunk.scs: Unmounted.
+00:12:55.986 : [hashfs] dlc_sports.scs: Unmounted.
+00:12:55.986 : [hashfs] dlc_space.scs: Unmounted.
+00:12:55.986 : [hashfs] dlc_sci_st_wheels.scs: Unmounted.
+00:12:55.987 : [hashfs] dlc_rims.scs: Unmounted.
+00:12:55.987 : [hashfs] dlc_pink_ribbon.scs: Unmounted.
+00:12:55.987 : [hashfs] dlc_peterbilt_579.scs: Unmounted.
+00:12:55.987 : [hashfs] dlc_peterbilt_389.scs: Unmounted.
+00:12:55.988 : [hashfs] dlc_oversize.scs: Unmounted.
+00:12:55.988 : [hashfs] dlc_nevada.scs: Unmounted.
+00:12:55.988 : [hashfs] dlc_neon.scs: Unmounted.
+00:12:55.988 : [hashfs] dlc_michelin.scs: Unmounted.
+00:12:55.988 : [hashfs] dlc_mack_pinnacle.scs: Unmounted.
+00:12:55.989 : [hashfs] dlc_mack_anthem.scs: Unmounted.
+00:12:55.989 : [hashfs] dlc_lodeking.scs: Unmounted.
+00:12:55.989 : [hashfs] dlc_krone_agriculture.scs: Unmounted.
+00:12:55.989 : [hashfs] dlc_kenworth_w900.scs: Unmounted.
+00:12:55.990 : [hashfs] dlc_kenworth_t680_2022.scs: Unmounted.
+00:12:55.990 : [hashfs] dlc_kenworth_t680.scs: Unmounted.
+00:12:55.990 : [hashfs] dlc_jcb.scs: Unmounted.
+00:12:55.990 : [hashfs] dlc_international_lt.scs: Unmounted.
+00:12:55.990 : [hashfs] dlc_international_lonestar.scs: Unmounted.
+00:12:55.991 : [hashfs] dlc_international_9900i.scs: Unmounted.
+00:12:55.991 : [hashfs] dlc_heavy_cargo.scs: Unmounted.
+00:12:55.991 : [hashfs] dlc_halloween.scs: Unmounted.
+00:12:55.991 : [hashfs] dlc_goodyear.scs: Unmounted.
+00:12:55.992 : [hashfs] dlc_freightliner_cascadia2024.scs: Unmounted.
+00:12:55.992 : [hashfs] dlc_freightliner_cascadia2019.scs: Unmounted.
+00:12:55.992 : [hashfs] dlc_forest_harvesting.scs: Unmounted.
+00:12:55.992 : [hashfs] dlc_farm_machinery.scs: Unmounted.
+00:12:55.992 : [hashfs] dlc_dragon.scs: Unmounted.
+00:12:55.993 : [hashfs] dlc_christmas.scs: Unmounted.
+00:12:55.993 : [hashfs] dlc_bobcat.scs: Unmounted.
+00:12:55.993 : [hashfs] dlc_arizona.scs: Unmounted.
+00:12:55.994 : [dx11] Backbuffer released
+00:12:57.129 : [gfx] AGS deinitialized
+00:12:57.260 : [hashfs] base_cfg.scs: Unmounted.
+00:12:57.260 : [hashfs] locale.scs: Unmounted.
+00:12:57.261 : [hashfs] core.scs: Unmounted.
+00:12:57.261 : [hashfs] def.scs: Unmounted.
+00:12:57.262 : [hashfs] base_share.scs: Unmounted.
+00:12:57.263 : [hashfs] base_vehicle.scs: Unmounted.
+00:12:57.264 : [hashfs] base_map.scs: Unmounted.
+00:12:57.271 : [hashfs] base.scs: Unmounted.
+00:12:57.271 : [hashfs] effect.scs: Unmounted.
+00:12:59.126 : [sys] Process manager shutdown.

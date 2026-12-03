@@ -1,0 +1,149 @@
+[2026-06-19 05:14:17.042] [DISPLAY] [Main ] [launcher] Opening log file.
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -epicAppId=gta5  -AUTH_LOGIN=unused -AUTH_PASSWORD=af47a29286af4cc08cfc3e7dc4393f17 -AUTH_TYPE=exchangecode -epicapp=9d2d0eb64d5c44529cece33fe2a46482 -epicenv=Prod -EpicPortal -epicusername="SANTOSYYYT" -epicuserid=26e3401c2e544579b0e350c9f5a0ce43 -epiclocale=es-MX -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosdomainenv=prod @args.txt
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] P4 Version: 
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] RGL Branch: release_05
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] Version:    1.0.105.2733
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] Session ID: 
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] Name Hash:  00000000
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo] Parameters:
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -skipPatcherCheck
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -epicAppId=gta5
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -AUTH_LOGIN=unused
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -AUTH_PASSWORD=af47a29286af4cc08cfc3e7dc4393f17
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -AUTH_TYPE=exchangecode
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -epicapp=9d2d0eb64d5c44529cece33fe2a46482
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -epicenv=Prod
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -EpicPortal
+[2026-06-19 05:14:17.043] [DISPLAY] [Main ] [startupinfo]     -epicusername=SANTOSYYYT
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startupinfo]     -epicuserid=26e3401c2e544579b0e350c9f5a0ce43
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startupinfo]     -epiclocale=es-MX
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startupinfo]     -epicsandboxid=0584d2013f0149a791e7b9bad0eec102
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startupinfo]     -rlrosdomainenv=prod
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startupinfo]     @args.txt
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startup] Initial Working Directory: C:\Program Files\Epic Games\GTAV
+[2026-06-19 05:14:17.044] [DISPLAY] [Main ] [startup] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2026-06-19 05:14:17.061] [DISPLAY] [Main ] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-06-19 05:14:17.061] [DISPLAY] [Main ] [localisation] Language updated to: 11
+[2026-06-19 05:14:17.110] [DISPLAY] [Main ] [external] Creating epic min mode launch
+[2026-06-19 05:14:17.110] [DISPLAY] [Main ] [external] Epic App Id: gta5
+[2026-06-19 05:14:17.110] [DISPLAY] [Main ] [external] Epic Location: C:\Program Files\Epic Games\GTAV
+[2026-06-19 05:14:17.110] [DISPLAY] [Main ] [external] Epic Relaunch: false
+[2026-06-19 05:14:17.121] [DISPLAY] [Main ] [external] Running from Epic Games Launcher.
+[2026-06-19 05:14:17.122] [DISPLAY] [Main ] [metadatamanager] Read external Epic metadata: gta5
+[2026-06-19 05:14:17.122] [DISPLAY] [Main ] [environment] SetEnvironment: prod
+[2026-06-19 05:14:17.123] [DISPLAY] [Main ] [subsystem] Init phase 1
+[2026-06-19 05:14:17.123] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\RockstarService.exe
+[2026-06-19 05:14:17.123] [DISPLAY] [Main ] [svc] Service version: 1.0.105.2733 (1.0.105.2733)
+[2026-06-19 05:14:17.123] [DISPLAY] [Main ] [svc] Starting service (attempt 1 / 3)...
+[2026-06-19 05:14:17.131] [DISPLAY] [Main ] [titlestorage] Could not get title list cache from disk; no titles known to be installed.
+[2026-06-19 05:14:17.131] [DISPLAY] [Main ] [preqmanager] Could not get preq list from disk; no preqs known to be installed.
+[2026-06-19 05:14:17.141] [WARNING] [Main ] [titlemanager] RGL install location not set, using exe location: C:\Program Files\Rockstar Games\Launcher
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] No version info: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-06-19 05:14:17.142] [WARNING] [Main ] [settingsmanager] Couldn't read settings file C:\Users\M\AppData\Local\Rockstar Games\Launcher\settings_user.dat; using defaults.
+[2026-06-19 05:14:17.142] [WARNING] [Main ] [settingsmanager] Couldn't read settings file C:\ProgramData\Rockstar Games\Launcher\settings_machine.dat; using defaults.
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [settingsmanager] No user language setting, defaulting to 'es-MX'
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [subsystem] Initializing group 0...
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [subsystem] Init phase 2
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [subsystem] Starting systems...
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [minmode] Overriding language from external game launch: es-MX
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [localisation] Language updated to: 11
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [subsystem] Starting diag...
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] Checking local versions...
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] No version info: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] Checking RGL version...
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [fileutils] Version: 0.0.0.0 | 1.0.105.2733 | FFP
+[2026-06-19 05:14:17.142] [DISPLAY] [Main ] [subsystem] Starting net...
+[2026-06-19 05:14:17.148] [DISPLAY] [Main ] [subsystem] Assigning pools...
+[2026-06-19 05:14:17.148] [DISPLAY] [Main ] [subsystem] Initializing engine...
+[2026-06-19 05:14:17.148] [DISPLAY] [Main ] [subsystem] Initializing group 1...
+[2026-06-19 05:14:17.500] [DISPLAY] [bgsvc] [svc] Received response from service.
+[2026-06-19 05:14:17.502] [DISPLAY] [net1 ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:17.502] [DISPLAY] [net1 ] [title] Current version for title [pv] Launcher : 1.0.105.2733
+[2026-06-19 05:14:17.979] [DISPLAY] [Main ] [systemtray] System tray: enabled
+[2026-06-19 05:14:17.987] [DISPLAY] [Main ] [launcher] Passed check: majorVersion(10.0.19045) >= 10
+[2026-06-19 05:14:17.991] [WARNING] [Main ] [svc_block] SharedMem::Allocate failed to allocate 226 bytes.  Free: 2097152, total: 2097152, download mem mapped: false
+[2026-06-19 05:14:17.991] [ ERROR ] [Main ] [svc_chunk] Unable to serialize folders to fix!
+[2026-06-19 05:14:18.054] [DISPLAY] [http1] [idownloader] Starting download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml'
+[2026-06-19 05:14:18.121] [DISPLAY] [http1] [idownloader] Completed download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml' (status: 0/200)
+[2026-06-19 05:14:18.171] [DISPLAY] [Workr] [marketing_promo] No promotion manifest in memory, refreshing from cloud.
+[2026-06-19 05:14:18.171] [DISPLAY] [Workr] [marketing_promo] Requesting new manifest
+[2026-06-19 05:14:18.171] [DISPLAY] [Workr] [titlemanager] Downloading title list...
+[2026-06-19 05:14:18.171] [DISPLAY] [Workr] [titlemanager] Downloading default title list (SCS)...
+[2026-06-19 05:14:18.171] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken='
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=' (status: 0/200)
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [services] Obtained NA-BAT
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [services] Parsed response from GetDefaultApps: 1 title(s), 1 branch(es)
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [titlemanager] Retrieved default title: launcher
+[2026-06-19 05:14:18.490] [ ERROR ] [Workr] [titlemanager] Launcher has no default branch!
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [titlemanager] Title list updated.
+[2026-06-19 05:14:18.490] [DISPLAY] [Workr] [launcher] Checking for self-update...
+[2026-06-19 05:14:18.496] [DISPLAY] [Workr] [mergedmanifest] Using regular build for launcher
+[2026-06-19 05:14:18.497] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetBuildManifestFullNoAuth?branchAccessToken=BRANCHACCESS token="nijfm1IEgX3mrFUwfqw/9P7DiIGNmxQplwpOB+ctGcRTOwYsyoFeUlNw8+o+7smkTHFO3PdBrPtv6MGYaR9HCxMaWKATeI0wIbqGvmjy6cU=",signature="kbF6eCLkfDd287WZau/Mf1pME0kI9lqUTU+YT9GXhMg=",keyversion="2"'
+[2026-06-19 05:14:18.882] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetBuildManifestFullNoAuth?branchAccessToken=BRANCHACCESS token="nijfm1IEgX3mrFUwfqw/9P7DiIGNmxQplwpOB+ctGcRTOwYsyoFeUlNw8+o+7smkTHFO3PdBrPtv6MGYaR9HCxMaWKATeI0wIbqGvmjy6cU=",signature="kbF6eCLkfDd287WZau/Mf1pME0kI9lqUTU+YT9GXhMg=",keyversion="2"' (status: 0/200)
+[2026-06-19 05:14:18.884] [DISPLAY] [Workr] [titleupdater] Doing chunk checks for launcher...
+[2026-06-19 05:14:18.884] [DISPLAY] [Workr] [titleupdater] Checked 0 chunk(s), 0 were empty, skipped 0 chunk(s) and 60 file(s)
+[2026-06-19 05:14:18.884] [DISPLAY] [Workr] [statuschecker] Title Rockstar Games Launcher: 0.0 KB / 239.35 MB
+[2026-06-19 05:14:18.884] [DISPLAY] [Workr] [selfupdate] Updating launcher...
+[2026-06-19 05:14:18.884] [DISPLAY] [Workr] [selfupdate] Branch 4, build 1187: Has NA-BAT
+[2026-06-19 05:14:20.357] [DISPLAY] [Workr] [diffpatch] 0 patchable files, total of 0.0 KB to download.
+[2026-06-19 05:14:20.703] [DISPLAY] [Admin] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/RetrieveFileChunkNoAuthMulti'
+[2026-06-19 05:14:21.054] [DISPLAY] [Admin] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/RetrieveFileChunkNoAuthMulti' (status: 0/200)
+[2026-06-19 05:14:28.020] [DISPLAY] [Workr] [downloadprogress] Dl: D|198659044|7|15|0|0
+[2026-06-19 05:14:28.021] [DISPLAY] [Workr] [titleupdater] Doing chunk checks for launcher...
+[2026-06-19 05:14:28.023] [DISPLAY] [Workr] [titleupdater] Checked 46 chunk(s), 0 were empty, skipped 15 chunk(s) and 0 file(s)
+[2026-06-19 05:14:28.028] [DISPLAY] [Workr] [titleupdater] Launcher needs to restart to be made up-to-date.
+[2026-06-19 05:14:28.028] [DISPLAY] [Workr] [titleupdater] Update of Rockstar Games Launcher succeeded; needs restart to complete.
+[2026-06-19 05:14:28.032] [DISPLAY] [Workr] [selfupdate] Applying downloaded self-update...
+[2026-06-19 05:14:30.359] [DISPLAY] [Workr] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:30.359] [DISPLAY] [Workr] [title] Current version for title [pv] Rockstar Games Launcher : 1.0.105.2733
+[2026-06-19 05:14:30.799] [WARNING] [bgsvc] [svc_transactionqueue] Transaction failed: 80
+[2026-06-19 05:14:30.814] [ ERROR ] [Workr] [svc_chunk] Failed to delete: C:\Program Files\Rockstar Games\Launcher\RockstarService.exe.old
+[2026-06-19 05:14:30.911] [WARNING] [bgsvc] [svc_transactionqueue] Transaction failed: 81
+[2026-06-19 05:14:30.912] [ ERROR ] [Workr] [svc_chunk] Failed to delete: C:\Program Files\Rockstar Games\Launcher\Launcher.exe.old
+[2026-06-19 05:14:31.896] [DISPLAY] [Workr] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:31.896] [DISPLAY] [Workr] [title] Current version for title [pv] Rockstar Games Launcher : 1.0.105.2733
+[2026-06-19 05:14:32.123] [DISPLAY] [Workr] [selfupdate] Self-update applied, need to restart.
+[2026-06-19 05:14:32.144] [DISPLAY] [Workr] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [launcher] Restarting to apply self-update...
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [lifecycle] Setting to restart after exit.
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [external] Requesting Epic re-launch of title '9d2d0eb64d5c44529cece33fe2a46482'
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [lifecycle] Restart args: -skipPatcherCheck -EpicPortal -epiclocale=es-MX -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosdomainenv=prod @args.txt -upgrade -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [launcher] Shutdown requested! Forced: false
+[2026-06-19 05:14:32.145] [DISPLAY] [Workr] [launcher] Completed Pre-initialization tasks
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] StartShutdown - Now in progress
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_REQUESTED -> SHUTDOWN_MAIN_WINDOW
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_MAIN_WINDOW -> SHUTDOWN_STARTUP_WINDOW
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_STARTUP_WINDOW -> SHUTDOWN_NOTIFICATION_MANAGER
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_NOTIFICATION_MANAGER -> SHUTDOWN_GAME_LAUNCHER
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_GAME_LAUNCHER -> SHUTDOWN_WINDOW_CONTROLLER
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_WINDOW_CONTROLLER -> SHUTDOWN_STOP_WORKER_THREADS
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_STOP_WORKER_THREADS -> SHUTDOWN_TITLES
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_TITLES -> SHUTDOWN_DISK
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_DISK -> SHUTDOWN_BACKGROUND_SERVICE
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_BACKGROUND_SERVICE -> SHUTDOWN_TELEMETRY
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_TELEMETRY -> SHUTDOWN_CACHED_REQUEST_MANAGER
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_CACHED_REQUEST_MANAGER -> SHUTDOWN_SETTINGS_MANAGER
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_SETTINGS_MANAGER -> SHUTDOWN_SDK
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_SDK -> SHUTDOWN_PRESENCE
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_PRESENCE -> SHUTDOWN_SUBSYSTEMS
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SHUTDOWN_SUBSYSTEMS -> SHUTDOWN_IN_PROGRESS
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] Telemetry flushed
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] Window destroyed
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] SDK ready for shutdown
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] Notifications cleared
+[2026-06-19 05:14:32.157] [DISPLAY] [Main ] [launcher] No games running
+[2026-06-19 05:14:32.174] [DISPLAY] [Main ] [launcher] Worker Threads shutdown
+[2026-06-19 05:14:32.310] [DISPLAY] [Main ] [launcher] Title state flushed
+[2026-06-19 05:14:32.310] [DISPLAY] [Main ] [launcher] Disk state flushed
+[2026-06-19 05:14:32.310] [DISPLAY] [Main ] [launcher] Cached Requests cleared
+[2026-06-19 05:14:32.327] [DISPLAY] [Main ] [launcher] Settings saved
+[2026-06-19 05:14:32.327] [DISPLAY] [Main ] [launcher] Presence signed out
+[2026-06-19 05:14:32.327] [DISPLAY] [Main ] [launcher] All subsystems have shut down
+[2026-06-19 05:14:32.330] [DISPLAY] [Main ] [launcher] SHUTDOWN_IN_PROGRESS -> SHUTDOWN_COMPLETE
+[2026-06-19 05:14:32.330] [DISPLAY] [Main ] [app] Application quit requested (exit code: 0)
+[2026-06-19 05:14:32.330] [DISPLAY] [Main ] [launcher] SHUTDOWN_COMPLETE -> SHUTDOWN_EXITING
+[2026-06-19 05:14:32.376] [DISPLAY] [Main ] [svc] Stopping the background service.

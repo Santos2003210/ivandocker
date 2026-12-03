@@ -1,0 +1,51 @@
+[2026-06-19 05:14:48.020] [  6544] [4164] ===================================
+[2026-06-19 05:14:48.020] [  6544] [4164] Browser process opened from pid: 5512
+[2026-06-19 05:14:48.020] [  6544] [4164] Language: es
+[2026-06-19 05:14:48.021] [  6544] [4164] Connecting to IPC channel: rgsc_ipc_1588_channel_0
+[2026-06-19 05:14:48.021] [  6544] [4164] Product version: RockstarGames/2.4.0.194/1.0.106.2879/launcher/Epic
+[2026-06-19 05:14:48.175] [  6544] [4164] OnChannelConnected - rgsc_ipc_1588_channel_0 (remoteProcessId 5512)
+[2026-06-19 05:14:51.864] [  6544] [4164] Renderer[1][11612] IPC Channel Response: 11612 -> rgsc_ipc_1588_channel_1
+[2026-06-19 05:14:51.864] [  6544] [4164] Renderer[1][11612] Connecting to IPC channel: rgsc_ipc_1588_channel_1
+[2026-06-19 05:14:51.899] [  6544] [4164] Renderer[1][11612] OnChannelConnected - rgsc_ipc_1588_channel_1 (remoteProcessId 5512)
+[2026-06-19 05:14:53.287] [  6544] [4164] Renderer[2][15516] IPC Channel Response: 15516 -> rgsc_ipc_1588_channel_2
+[2026-06-19 05:14:53.287] [  6544] [4164] Renderer[2][15516] Connecting to IPC channel: rgsc_ipc_1588_channel_2
+[2026-06-19 05:14:53.370] [  6544] [4164] Renderer[2][15516] OnChannelConnected - rgsc_ipc_1588_channel_2 (remoteProcessId 5512)
+[2026-06-19 05:22:43.492] [  6544] [4164] OnChannelError() - rgsc_ipc_1588_channel_0
+[2026-06-19 05:22:43.492] [  6544] [4164] Shutdown requested
+[2026-06-19 05:22:45.506] [  6544] [4164] Timed out waiting for windows to close on shutdown
+[2026-06-19 05:22:45.521] [  6544] [4164] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-06-19 05:22:48.625] [  6544] [4164] MainMessageLoopInternalPump - Shutdown
+[2026-06-19 05:24:32.385] [ 17348] [2228] ===================================
+[2026-06-19 05:24:32.385] [ 17348] [2228] Browser process opened from pid: 11940
+[2026-06-19 05:24:32.385] [ 17348] [2228] Language: es
+[2026-06-19 05:24:32.386] [ 17348] [2228] Connecting to IPC channel: rgsc_ipc_2ea4_channel_0
+[2026-06-19 05:24:32.386] [ 17348] [2228] Product version: RockstarGames/2.4.0.194/1.0.106.2879/launcher/Epic
+[2026-06-19 05:24:32.488] [ 17348] [2228] OnChannelConnected - rgsc_ipc_2ea4_channel_0 (remoteProcessId 11940)
+[2026-06-19 05:24:32.937] [ 17348] [2228] Renderer[1][13156] IPC Channel Response: 13156 -> rgsc_ipc_2ea4_channel_1
+[2026-06-19 05:24:32.937] [ 17348] [2228] Renderer[1][13156] Connecting to IPC channel: rgsc_ipc_2ea4_channel_1
+[2026-06-19 05:24:32.968] [ 17348] [2228] Renderer[1][13156] OnChannelConnected - rgsc_ipc_2ea4_channel_1 (remoteProcessId 11940)
+[2026-06-19 05:24:34.176] [ 17348] [2228] Renderer[2][12576] IPC Channel Response: 12576 -> rgsc_ipc_2ea4_channel_2
+[2026-06-19 05:24:34.177] [ 17348] [2228] Renderer[2][12576] Connecting to IPC channel: rgsc_ipc_2ea4_channel_2
+[2026-06-19 05:24:34.281] [ 17348] [2228] Renderer[2][12576] OnChannelConnected - rgsc_ipc_2ea4_channel_2 (remoteProcessId 11940)
+[2026-06-19 05:26:29.559] [ 17348] [2228] OnChannelError() - rgsc_ipc_2ea4_channel_0
+[2026-06-19 05:26:29.559] [ 17348] [2228] Shutdown requested
+[2026-06-19 05:26:31.573] [ 17348] [2228] Timed out waiting for windows to close on shutdown
+[2026-06-19 05:26:31.589] [ 17348] [2228] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-06-19 05:26:34.699] [ 17348] [2228] MainMessageLoopInternalPump - Shutdown
+[2026-11-01 19:15:25.560] [ 15676] [ 7E8] ===================================
+[2026-11-01 19:15:25.571] [ 15676] [ 7E8] Browser process opened from pid: 22220
+[2026-11-01 19:15:25.571] [ 15676] [ 7E8] Language: es
+[2026-11-01 19:15:25.571] [ 15676] [ 7E8] Connecting to IPC channel: rgsc_ipc_56cc_channel_0
+[2026-11-01 19:15:25.573] [ 15676] [ 7E8] Product version: RockstarGames/2.4.0.240/1.0.109.3031/launcher/Epic
+[2026-11-01 19:15:25.827] [ 15676] [ 7E8] OnChannelConnected - rgsc_ipc_56cc_channel_0 (remoteProcessId 22220)
+[2026-11-01 19:15:26.494] [ 15676] [ 7E8] Renderer[1][24768] IPC Channel Response: 24768 -> rgsc_ipc_56cc_channel_1
+[2026-11-01 19:15:26.494] [ 15676] [ 7E8] Renderer[1][24768] Connecting to IPC channel: rgsc_ipc_56cc_channel_1
+[2026-11-01 19:15:26.535] [ 15676] [ 7E8] Renderer[1][24768] OnChannelConnected - rgsc_ipc_56cc_channel_1 (remoteProcessId 22220)
+[2026-11-01 19:15:28.208] [ 15676] [ 7E8] Renderer[2][24404] IPC Channel Response: 24404 -> rgsc_ipc_56cc_channel_2
+[2026-11-01 19:15:28.208] [ 15676] [ 7E8] Renderer[2][24404] Connecting to IPC channel: rgsc_ipc_56cc_channel_2
+[2026-11-01 19:15:28.249] [ 15676] [ 7E8] Renderer[2][24404] OnChannelConnected - rgsc_ipc_56cc_channel_2 (remoteProcessId 22220)
+[2026-11-02 01:10:30.083] [ 15676] [ 7E8] OnChannelError() - rgsc_ipc_56cc_channel_0
+[2026-11-02 01:10:30.099] [ 15676] [ 7E8] Shutdown requested
+[2026-11-02 01:10:32.104] [ 15676] [ 7E8] Timed out waiting for windows to close on shutdown
+[2026-11-02 01:10:32.120] [ 15676] [ 7E8] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-11-02 01:10:35.315] [ 15676] [ 7E8] MainMessageLoopInternalPump - Shutdown

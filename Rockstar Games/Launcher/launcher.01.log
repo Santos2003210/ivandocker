@@ -1,0 +1,74 @@
+[2026-11-01 19:15:11.698] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-11-01 19:15:11.698] [DISPLAY] [Main ] [fileutils] File version 1.0.109.3031 (for C:\Program Files\Rockstar Games\Launcher\Launcher.exe)
+[2026-11-01 19:15:11.699] [DISPLAY] [Main ] [sysinfo] Getting video card
+[2026-11-01 19:15:11.708] [DISPLAY] [Main ] [sysinfo] Reading vulkan version
+[2026-11-01 19:15:11.740] [DISPLAY] [Main ] [dx12] Retrieving D3D12 graphics info
+[2026-11-01 19:15:12.229] [DISPLAY] [Main ] [launcher] Opening log file.
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -EpicPortal -epiclocale=es-MX -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosdomainenv=prod @args.txt -upgrade -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] P4 Version: Change 71879002
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Version:    1.0.109.3031
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Process ID:    804
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Session ID:    9d512001-1d09-11f6-9d64-0dfc4a1722e7
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Name Hash:     5F62DE0B
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Time Zone: Hora estándar Pacífico (México) (Currently in Standard Time)
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] System Time: 2026-11-02T03:15:12+00:00
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Local Time: 2026-11-01T19:15:12-08:00
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo] Parameters:
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -skipPatcherCheck
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -EpicPortal
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -epiclocale=es-MX
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -epicsandboxid=0584d2013f0149a791e7b9bad0eec102
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -rlrosdomainenv=prod
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     @args.txt
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -upgrade
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startupinfo]     -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startup] Initial Working Directory: C:\Program Files\Rockstar Games\Launcher
+[2026-11-01 19:15:12.245] [DISPLAY] [Main ] [startup] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2026-11-01 19:15:12.246] [DISPLAY] [Main ] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-11-01 19:15:12.247] [DISPLAY] [Main ] [localisation] Language updated to: 11
+[2026-11-01 19:15:12.297] [DISPLAY] [Main ] [external] Creating epic min mode launch
+[2026-11-01 19:15:12.297] [DISPLAY] [Main ] [external] Epic App Id: 
+[2026-11-01 19:15:12.297] [DISPLAY] [Main ] [external] Epic Location: C:\Program Files\Epic Games\GTAV
+[2026-11-01 19:15:12.297] [DISPLAY] [Main ] [external] Epic Relaunch: true
+[2026-11-01 19:15:12.306] [ ERROR ] [Main ] [shell] Could not do OpenProcess on parent process.
+[2026-11-01 19:15:12.306] [DISPLAY] [Main ] [external] Unable to query parent process
+[2026-11-01 19:15:12.307] [DISPLAY] [Main ] [metadatamanager] Read external Epic metadata: 
+[2026-11-01 19:15:12.307] [DISPLAY] [Main ] [startup] Relaunch from third party platform required
+[2026-11-01 19:15:12.307] [DISPLAY] [Main ] [launcher] Launching epic title: 9d2d0eb64d5c44529cece33fe2a46482
+[2026-11-01 19:15:12.672] [DISPLAY] [Main ] [startup] Shutting down to request third-party min-mode launch
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [main] Exception: 0x800401f0 (2147746288)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 0] 00007FF71A5CC4B9 (Launcher.exe)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 1] 00007FFF0C6E44D6 (ntdll.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 2] 00007FFF0C6E3C75 (ntdll.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 3] 00007FFF0C639F3D (ntdll.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 4] 00007FFF098D408A (KERNELBASE.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 5] 00007FFF0A3EA7E4 (RPCRT4.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 6] 00007FFF0A3C5DB4 (RPCRT4.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 7] 00007FFF0A4480E9 (RPCRT4.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 8] 00007FFF0B7955A6 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [ 9] 00007FFF0B9E7672 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [10] 00007FFF0B816624 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [11] 00007FFF0B8C4DD9 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [12] 00007FFF0B92ECEF (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [13] 00007FFF0B8FF2CF (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [14] 00007FFF0B8FEEE1 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [15] 00007FFF0B80C4EB (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [16] 00007FFF0B80B3E9 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [17] 00007FFF075FA24B (windows.storage.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [18] 00007FFF075023CB (windows.storage.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [19] 00007FFF07598471 (windows.storage.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [20] 00007FFF0B829BAC (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [21] 00007FFF0B8265B4 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [22] 00007FFF0B826392 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [23] 00007FFF0B825B01 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [24] 00007FFF0B8253C5 (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [25] 00007FFF0B8198DC (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [26] 00007FFF0B81E25F (combase.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [27] 00007FFF0C253C35 (shcore.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [28] 00007FFF0A4BDDA7 (KERNEL32.DLL)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] [29] 00007FFF0C69EE4C (ntdll.dll)
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] Hash: 0x59375576
+[2026-11-01 19:15:12.673] [ ERROR ] [x22d0] [backtrace] Base: 00007FF71A360000
+[2026-11-01 19:15:12.673] [DISPLAY] [x22d0] [launcher] Closing log file to copy to C:\Users\M\AppData\Local\Rockstar Games\Launcher\CrashLogs\launcher.log
+[2026-11-01 19:15:12.673] [DISPLAY] [x22d0] [launcher] Closing log file.

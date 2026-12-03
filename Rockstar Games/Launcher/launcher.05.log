@@ -1,0 +1,39 @@
+[2026-06-19 05:14:34.060] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:34.062] [DISPLAY] [Main ] [sysinfo] Getting video card
+[2026-06-19 05:14:34.068] [DISPLAY] [Main ] [sysinfo] Reading vulkan version
+[2026-06-19 05:14:34.076] [DISPLAY] [Main ] [dx12] Retrieving D3D12 graphics info
+[2026-06-19 05:14:34.239] [DISPLAY] [Main ] [launcher] Opening log file.
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -EpicPortal -epiclocale=es-MX -epicsandboxid=0584d2013f0149a791e7b9bad0eec102 -rlrosdomainenv=prod @args.txt -upgrade -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] P4 Version: Change 66500242
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] RGL Source Stream: release_01
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Version:    1.0.106.2879
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Process ID:    18876
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Session ID:    1cced801-35ef-1210-847c-ff294111b910
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Name Hash:     5F62DE0B
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Time zone information unknown
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] System Time: 2026-06-19T11:14:34+00:00
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Local Time: 2026-06-19T05:14:34-06:00
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo] Parameters:
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -skipPatcherCheck
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -EpicPortal
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -epiclocale=es-MX
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -epicsandboxid=0584d2013f0149a791e7b9bad0eec102
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -rlrosdomainenv=prod
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     @args.txt
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -upgrade
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startupinfo]     -relaunchFromEpic=9d2d0eb64d5c44529cece33fe2a46482
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startup] Initial Working Directory: C:\Program Files\Rockstar Games\Launcher
+[2026-06-19 05:14:34.240] [DISPLAY] [Main ] [startup] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2026-06-19 05:14:34.248] [DISPLAY] [Main ] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-06-19 05:14:34.248] [DISPLAY] [Main ] [localisation] Language updated to: 11
+[2026-06-19 05:14:34.297] [DISPLAY] [Main ] [external] Creating epic min mode launch
+[2026-06-19 05:14:34.297] [DISPLAY] [Main ] [external] Epic App Id: 
+[2026-06-19 05:14:34.297] [DISPLAY] [Main ] [external] Epic Location: C:\Program Files\Epic Games\GTAV
+[2026-06-19 05:14:34.297] [DISPLAY] [Main ] [external] Epic Relaunch: true
+[2026-06-19 05:14:34.303] [ ERROR ] [Main ] [shell] Could not do OpenProcess on parent process.
+[2026-06-19 05:14:34.303] [DISPLAY] [Main ] [external] Unable to query parent process
+[2026-06-19 05:14:34.304] [DISPLAY] [Main ] [metadatamanager] Read external Epic metadata: 
+[2026-06-19 05:14:34.304] [DISPLAY] [Main ] [startup] Relaunch from third party platform required
+[2026-06-19 05:14:34.304] [DISPLAY] [Main ] [launcher] Launching epic title: 9d2d0eb64d5c44529cece33fe2a46482
+[2026-06-19 05:14:34.492] [DISPLAY] [Main ] [startup] Shutting down to request third-party min-mode launch

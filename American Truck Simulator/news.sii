@@ -1,0 +1,313 @@
+SiiNunit
+{
+news_messages : _nameless.1ac.f710.79e8 {
+ update_timestamp: 1782634993
+ for_version: "1.60.1.0s"
+ content_id: ""
+ lang_id: es_es
+ latest_version: "1.60.1.0s"
+ latest_version_url: "https://eurotrucksimulator2.com/update.php"
+ messages: 30
+ messages[0]: _nameless.1ab.9df5.0b18
+ messages[1]: _nameless.1ab.9df5.0bd8
+ messages[2]: _nameless.1ab.9df4.f498
+ messages[3]: _nameless.1ab.9df4.f558
+ messages[4]: _nameless.1ab.9df4.fb58
+ messages[5]: _nameless.1ab.9df4.f798
+ messages[6]: _nameless.1ab.9df4.ffd8
+ messages[7]: _nameless.1ab.9df4.ed18
+ messages[8]: _nameless.1ab.9df4.f858
+ messages[9]: _nameless.1ab.9df4.edd8
+ messages[10]: _nameless.1ab.9df5.0818
+ messages[11]: _nameless.1ab.9df4.fc18
+ messages[12]: _nameless.1ab.9df5.08d8
+ messages[13]: _nameless.1ab.9df5.0398
+ messages[14]: _nameless.1ab.9df4.f918
+ messages[15]: _nameless.1ab.9df4.ef58
+ messages[16]: _nameless.1ab.9df4.fcd8
+ messages[17]: _nameless.1ab.9df5.0998
+ messages[18]: _nameless.1ab.9df4.ee98
+ messages[19]: _nameless.1ab.9df4.f9d8
+ messages[20]: _nameless.1ab.9df4.ff18
+ messages[21]: _nameless.1ab.9df5.0758
+ messages[22]: _nameless.1ab.9df5.0a58
+ messages[23]: _nameless.1ab.9df4.fd98
+ messages[24]: _nameless.1ab.9df4.fe58
+ messages[25]: _nameless.1ab.9df5.0158
+ messages[26]: _nameless.1ab.9df4.f198
+ messages[27]: _nameless.1ab.9df5.0218
+ messages[28]: _nameless.1ab.9df4.f618
+ messages[29]: _nameless.1ab.9df4.f258
+}
+
+news_message : _nameless.1ab.9df5.0b18 {
+ timestamp: 1782453600
+ type: news
+ title: "ATS Road Trip: Ford F-150 Gameplay Preview"
+ image_hash: FC309C7D9B10DA64030BCF5EC1490EC8EBC2E8D7DD26E96ACD8AD7A3C42E9E99
+ url: "https://blog.scssoft.com/2026/06/ats-road-trip-ford-f-150-gameplay.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we're excited to share something we know our #BestCommunityEver has been eagerly waiting for - the first gameplay video preview from project Road Trip, with the Ford F-150 as the first vehicle in the spotlight."
+}
+
+news_message : _nameless.1ab.9df5.0bd8 {
+ timestamp: 1782367200
+ type: news
+ title: "1.61 Experimental Beta"
+ image_hash: 7548D07B30AF164D422AFF30CC8FFDCC7F45FC79C9B398E1B7792BD3E581996C
+ url: "https://blog.scssoft.com/2026/06/ets2-ats-161-experimental-beta.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Even though the 1.60 update for American Truck Simulator was released just last week, we are already working on features for future updates. And since we want to gather as much feedback from our #BestCommunityEver, we are starting an experimental beta way in advance of the actual update release."
+}
+
+news_message : _nameless.1ab.9df4.f498 {
+ timestamp: 1782194400
+ type: news
+ title: "South Dakota: Badlands"
+ image_hash: ACF9BC604545F4683B8D70FFFCCA5F7ECBE334FDAE1D66020EFAD3730170C01F
+ url: "https://blog.scssoft.com/2026/06/south-dakota-badlands.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we would like to show you a preview of one of the most famous and unique landscapes we have been recreating for the South Dakota DLC for American Truck Simulator - the beautiful Badlands National Park!"
+}
+
+news_message : _nameless.1ab.9df4.f558 {
+ timestamp: 1781589600
+ type: news
+ title: "1.60 Update Release"
+ image_hash: A51BB23006E6B58666A22AEF620D5AAF38DD33730B3438D683CA5D07FAC56DD1
+ url: "https://blog.scssoft.com/2026/06/american-truck-simulator-160-update-release.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We're excited to announce that the 1.60 update for American Truck Simulator has officially been released and is now available on Steam!"
+}
+
+news_message : _nameless.1ab.9df4.fb58 {
+ timestamp: 1781330400
+ type: news
+ title: "British Columbia: Building Canada with Wety"
+ image_hash: 8F6A47762F26D4206D53BACF67AA1097398B7D6890CE3B9AD30669E3A6403651
+ url: "https://blog.scssoft.com/2026/06/british-columbia-building-canada-with.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Expanding American Truck Simulator into Canada is much more than just adding new roads and cities. As our teams work on bringing British Columbia, our first Canadian province to ATS, a lot of work is taking place behind the scenes to ensure it feels authentic and recognizable."
+}
+
+news_message : _nameless.1ab.9df4.f798 {
+ timestamp: 1781157600
+ type: news
+ title: "Game Radio: Meet the Team"
+ image_hash: 3F4BBA26498C5A8089DC267D33FE5588A7CA6559F0009F5A51BA92EE78A56E4D
+ url: "https://blog.scssoft.com/2026/06/game-radio-meet-team.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Behind every new feature in our games is a dedicated team of talented people working together to bring ideas to life. In this special edition of our Meet the Team, we'd like to introduce some of the people who have been instrumental in creating Game Radio, from the earliest concepts to its implementation in American Truck Simulator."
+}
+
+news_message : _nameless.1ab.9df4.ffd8 {
+ timestamp: 1781071200
+ type: news
+ title: "South Dakota: Custom Depots #2"
+ image_hash: F8544D5B58560E91976343F9D1AD93B12EFB12D30E3990335E074360240DF0DE
+ url: "https://blog.scssoft.com/2026/06/south-dakota-custom-depots-2.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we're happy to share more of the custom depots you'll deliver to and from in our upcoming South Dakota DLC for American Truck Simulator. From busy agricultural industries to a large scrapyard, let's take a closer look at what our teams have been busy creating!"
+}
+
+news_message : _nameless.1ab.9df4.ed18 {
+ timestamp: 1780984800
+ type: news
+ title: "1.60 Update: Kenworth TourAmerica Paint Jobs"
+ image_hash: 833F8219BDC0490EEA4BD211847AF2B264D46DD27FDC55566D97E37520283BC8
+ url: "https://blog.scssoft.com/2026/06/160-update-kenworth-touramerica-paint.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We are excited to introduce the TourAmerica paint jobs for the Kenworth T680 2022 and W900 as free content in the upcoming 1.60 update for American Truck Simulator!"
+}
+
+news_message : _nameless.1ab.9df4.f858 {
+ timestamp: 1780639200
+ type: news
+ title: "Introducing Indiana"
+ image_hash: DB978381B5270E780C77CFF81A2BCCDEEFB14213B54CA3C989036F34886AA319
+ url: "https://blog.scssoft.com/2026/06/introducing-indiana.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we are excited to officially announce that a brand-new map expansion is on the horizon for American Truck Simulator. Get ready to discover the crossroads of the Midwest with the upcoming Indiana DLC for American Truck Simulator"
+}
+
+news_message : _nameless.1ab.9df4.edd8 {
+ timestamp: 1780380000
+ type: news
+ title: "1.60 Update Open Beta"
+ image_hash: F87997D358EB2AE6E3EDECE8DE36D77B5354A808C613D566E7B3A0A15B9698C8
+ url: "https://blog.scssoft.com/2026/06/american-truck-simulator-160-update.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We\xe2\x80\x99re excited to share that the 1.60 Open Beta for American Truck Simulator is now available for players to try out. If you decide to join the beta, we\xe2\x80\x99d really appreciate it if you report any bugs or issues you encounter in the appropriate section of our official forums."
+}
+
+news_message : _nameless.1ab.9df5.0818 {
+ timestamp: 1780293600
+ type: news
+ title: "1.60: Players' Company Paint Jobs"
+ image_hash: C6B80129248060E22A1DA314AA1368418A8F9425075BEFC7A50BB9914E9F8454
+ url: "https://blog.scssoft.com/2026/06/ats-160-players-company-paint-jobs.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we\xe2\x80\x99re excited to share more details about a feature coming to American Truck Simulator in Update 1.60 - Players\xe2\x80\x99 Company Paint Jobs!"
+}
+
+news_message : _nameless.1ab.9df4.fc18 {
+ timestamp: 1780207200
+ type: news
+ title: "1.60 Update: Expanded Rest Mechanic"
+ image_hash: B2E4BEF72F7FD9F7B9347BDB05ADD5D4451AF4A8CFAFAEE1F0FBDF3B9C57581A
+ url: "https://blog.scssoft.com/2026/05/160-update-expanded-rest-mechanic.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we are happy to give you a glimpse at the upcoming 1.60 update for both Euro Truck Simulator 2 and American Truck Simulator with the Expanded Rest Mechanic feature, which will change how the fatigue system in our games works, so let's take a look!"
+}
+
+news_message : _nameless.1ab.9df5.08d8 {
+ timestamp: 1780034400
+ type: news
+ title: "Where Next?"
+ image_hash: 72EA2EA81267285D54018D83E8D6A56F87010AD4B82F2EE72D79B2A9C347AADA
+ url: "https://blog.scssoft.com/2026/05/american-truck-simulator-where-next.html?utm_source=ingame_ats&utm_medium=news"
+ text: "It has been a few days since the last DLC was released, so it is time for us to begin looking ahead in American Truck Simulator. While today is not quite the official reveal, we do have a small teaser from a brand-new destination currently in development for ATS, and we think some of you may already be able to guess where our journey will lead next."
+}
+
+news_message : _nameless.1ab.9df5.0398 {
+ timestamp: 1779948000
+ type: news
+ title: "1.60 Update: Improved Material System"
+ image_hash: 0738B14198B11B40D14D4BE5B331EF2CC705178730D6CB118C49191EC62E1752
+ url: "https://blog.scssoft.com/2026/05/160-update-improved-material-system.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we're excited to share something we know our #BestCommunityEver has been eagerly waiting for - the first gameplay video preview from project Road Trip, with the Ford F-150 as the first vehicle in the spotlight."
+}
+
+news_message : _nameless.1ab.9df4.f918 {
+ timestamp: 1779861600
+ type: news
+ title: "1.60 Update: Game Radio"
+ image_hash: 8301FB0CF26DAE85521F107BCC7E6B207C91DF5272D7A5CA7DF4FC305C07006E
+ url: "https://blog.scssoft.com/2026/05/160-update-game-radio.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we are excited to share with our community a brand-new feature coming to both Euro Truck Simulator 2 and American Truck Simulator with the upcoming 1.60 update - Game Radio!"
+}
+
+news_message : _nameless.1ab.9df4.ef58 {
+ timestamp: 1779688800
+ type: news
+ title: "Illinois: Community Spotlight"
+ image_hash: 8D1188FDA1E5655C6C4E5633A915CAA2AB7D482DED65DB971DBE7B604D5F0453
+ url: "https://blog.scssoft.com/2026/05/illinois-community-spotlight.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Since the release of the Illinois DLC for American Truck Simulator, we\xe2\x80\x99ve loved seeing all of your screenshots, videos, reviews, and trucking adventures from across the Prairie State. Watching you explore everything Illinois has to offer has been incredibly rewarding for our team, which is why we wanted to shine a spotlight on some of our favourite community content, as shared by you!"
+}
+
+news_message : _nameless.1ab.9df4.fcd8 {
+ timestamp: 1779602400
+ type: news
+ title: "1.60 Update: Job Details Widget"
+ image_hash: 2198C1794D612EAA4EB24EB691C8836B23281B09AC1018E4E85CF1CFA3F37EE4
+ url: "https://blog.scssoft.com/2026/05/160-update-job-details-widget.html?utm_source=ingame_ats&utm_medium=news"
+ text: "With the upcoming 1.60 update, we are continuing to refine the widget system in both Euro Truck Simulator 2 and American Truck Simulator based on feedback gathered from our community. Following that, we will be introducing the Job Details Widget."
+}
+
+news_message : _nameless.1ab.9df5.0998 {
+ timestamp: 1779170400
+ type: news
+ title: "South Dakota: Hot Springs"
+ image_hash: A6D185519E6714D7C4657D1B75C4E830B9DDC6CBCF1E991FD59303AE0FB4ED0A
+ url: "https://blog.scssoft.com/2026/05/south-dakota-hot-springs.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Looking for a mix of nature, history, and relaxation all in one spot? Hot Springs, South Dakota, is calling your name! Located at the southern end of the beautiful Black Hills, this historic town is one of the many destinations you\xe2\x80\x99ll discover in our upcoming South Dakota DLC for American Truck Simulator."
+}
+
+news_message : _nameless.1ab.9df4.ee98 {
+ timestamp: 1778738400
+ type: news
+ title: "Illinois DLC Release"
+ image_hash: DD24B252046262BC7471E108F845A2E1BDDF716AA3B51422B659E1595EA6F2A2
+ url: "https://blog.scssoft.com/2026/05/illinois-dlc-release.html?utm_source=ingame_ats&utm_medium=news"
+ text: "It's so exciting when something you've been working on for quite some time is finally done. Today is the day, as the long-awaited Illinois DLC for American Truck Simulator is ready to welcome its first truckers!"
+}
+
+news_message : _nameless.1ab.9df4.f9d8 {
+ timestamp: 1778652000
+ type: news
+ title: "ATS Volvo VNL 2025 + Volvo VNR Electric Release"
+ image_hash: 7713C5DCA5D88915C8FA82E11701067119DFC76AD533BA03871D52818B71C31B
+ url: "https://blog.scssoft.com/2026/05/ats-volvo-vnl-2025-volvo-vnr-electric.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we\xe2\x80\x99re excited to bring not one, but two new additions to American Truck Simulator! Whether you prefer the power and comfort of long-haul trucking or the cutting-edge innovation of electric mobility, this update delivers something special for every kind of driver. Introducing the all-new 2025 Volvo VNL and Volvo VNR Electric!"
+}
+
+news_message : _nameless.1ab.9df4.ff18 {
+ timestamp: 1778565600
+ type: news
+ title: "Road Trip: Dodge Challenger Hellcat Widebody"
+ image_hash: 69F96DD534BB800B67A7D145235FD030B696E3A85FF4F550FB946D5A9E96B63D
+ url: "https://blog.scssoft.com/2026/05/road-trip-dodge-challenger-hellcat.html?utm_source=ingame_ats&utm_medium=news"
+ text: "For our Road Trip project in American Truck Simulator, we continue to expand a growing collection of legendary vehicles that feel perfectly at home cruising endless highways and scenic byways across America. Today, we\xe2\x80\x99re excited to share a work-in-progress look at the 2023 Dodge Challenger SRT Hellcat Widebody, one of the most iconic American muscle cars of modern times."
+}
+
+news_message : _nameless.1ab.9df5.0758 {
+ timestamp: 1778479200
+ type: news
+ title: "British Columbia: Building Canada with Patrix"
+ image_hash: 9BB0CC0112E1563B813D104CEB122083E1625BF7F65CF42F59F7F794C470227E
+ url: "https://blog.scssoft.com/2026/05/building-canada-with-patrix.html.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we\xe2\x80\x99re taking a closer look behind the scenes of Building Canada, focusing on the creation of British Columbia and what it takes to bring it into American Truck Simulator."
+}
+
+news_message : _nameless.1ab.9df5.0a58 {
+ timestamp: 1778306400
+ type: news
+ title: "Illinois: Chicago + BIG in Illinois"
+ image_hash: B3B394FEE698F53861866EAD923F06E81D63853B0F2682280D6F7774879B5101
+ url: "https://blog.scssoft.com/2026/05/illinois-chicago-big-in-illinois.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Chicago, the city that never stops moving, best known for its iconic skyline, hot dogs, and historic architecture. Today, we\xe2\x80\x99re excited to give you a closer look at the Windy City, its unique road network, and the new Special Transport routes."
+}
+
+news_message : _nameless.1ab.9df4.fd98 {
+ timestamp: 1777960800
+ type: news
+ title: "1.59 Update Release"
+ image_hash: 0A03EBBF91309F3366F5C5ECE5C858CC24CC9A80BC997E2C11527C5C89683086
+ url: "https://blog.scssoft.com/2026/05/american-truck-simulator-159-update.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We're thrilled to announce that the 1.59 update for American Truck Simulator has officially been released and is now available on Steam!"
+}
+
+news_message : _nameless.1ab.9df4.fe58 {
+ timestamp: 1777788000
+ type: news
+ title: "ATS Road Trip - Ford Car Pack: Bronco Badlands"
+ image_hash: 22A7849E3D53B9FCAB333C5CB5A83D8CBBF8A822F662FB45C6A536CBCBCA822F
+ url: "https://blog.scssoft.com/2026/04/ats-road-trip-ford-car-pack-bronco.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Today, we're excited to give you a closer look at the 2023 Ford Bronco Badlands, one of the vehicles that you'll be able to get behind the wheel of in our upcoming Road Trip module with the Ford Car Park DLC for American Truck Simulator."
+}
+
+news_message : _nameless.1ab.9df5.0158 {
+ timestamp: 1777442400
+ type: news
+ title: "Illinois: Release Date + Video Trailer Reveal"
+ image_hash: E629D070AC4FC49666685F28FE0591479CD1DE220C30AF025FEC098D0A806991
+ url: "https://blog.scssoft.com/2026/04/illinois-release-date-video-trailer.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Truckers, start your engines and get ready to roll through The Prairie State! From the towering skyline of Chicago to the highways that carry freight across the Midwest and beyond, we\xe2\x80\x99re excited to announce that the Illinois DLC will be released on May 14th 2026"
+}
+
+news_message : _nameless.1ab.9df4.f198 {
+ timestamp: 1777356000
+ type: news
+ title: "New Truck Spotted in ATS!"
+ image_hash: 2B4C26CAB94E550FE2E05F59CEF9D273F6C7CFD9DDFB5340A36A4480F6AC7401
+ url: "https://blog.scssoft.com/2026/04/new-truck-spotted-in-ats.html?utm_source=ingame_ats&utm_medium=news"
+ text: "Lately, there\xe2\x80\x99s been quite a bit of chatter echoing across the highways of ATS. From truck stops to weigh stations, drivers have been swapping stories about a certain unfamiliar rig cruising the open road. Naturally, this caught our attention."
+}
+
+news_message : _nameless.1ab.9df5.0218 {
+ timestamp: 1777183200
+ type: news
+ title: "Illinois: Gameplay Preview #2"
+ image_hash: 9455E72B425D225AADC57C7270F16BB227209A72A17362B0C19B32BDA55542CC
+ url: "https://blog.scssoft.com/2026/04/illinois-gameplay-preview-2.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We\xe2\x80\x99ve kept the engine running, because today we\xe2\x80\x99re excited to share a second gameplay preview from our upcoming Illinois DLC for American Truck Simulator! Ready to hit the road?"
+}
+
+news_message : _nameless.1ab.9df4.f618 {
+ timestamp: 1776837600
+ type: news
+ title: "South Dakota: Cities #2"
+ image_hash: 97F48D37C79FA0642BC37DD8683A8562C3132EEBD026474EB1771B826DEEA221
+ url: "https://blog.scssoft.com/2026/04/south-dakota-cities-2.html?utm_source=ingame_ats&utm_medium=news"
+ text: "We\xe2\x80\x99re excited to continue our journey across South Dakota, highlighting even more of the cities coming with this DLC for ATS. Each one has its own unique history and charm, which has been captured and recreated by our talented teams."
+}
+
+news_message : _nameless.1ab.9df4.f258 {
+ timestamp: 1776751200
+ type: news
+ title: "Illinois: New & Custom Depots"
+ image_hash: 9DB80EF4205914879D91C1A4672E2F278324573865F82F5C7DE9B79BBA16702C
+ url: "https://blog.scssoft.com/2026/04/illinois-new-custom-depots.html?utm_source=ingame_ats&utm_medium=news"
+ text: "In today's blog, we would like to show you the custom depots and completely new companies you will deliver cargo to and from in our upcoming Illinois DLC for American Truck Simulator, so let's take a look!"
+}
+
+}

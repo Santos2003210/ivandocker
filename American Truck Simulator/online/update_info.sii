@@ -1,0 +1,233 @@
+SiiNunit
+{
+patch_notes_info : _nameless.1ac.5c41.a218 {
+ lang_id: en_gb
+ content_id: "Tue, 16 Jun 2026 07:59:47 GMT"
+ messages: 28
+ messages[0]: _nameless.1ad.0768.7ad8
+ messages[1]: _nameless.1ad.0768.7348
+ messages[2]: _nameless.1ad.0768.6fd8
+ messages[3]: _nameless.1ad.0768.52f8
+ messages[4]: _nameless.1ad.0768.76b8
+ messages[5]: _nameless.1ad.0768.6378
+ messages[6]: _nameless.1ad.0768.74a8
+ messages[7]: _nameless.1ad.0768.6bb8
+ messages[8]: _nameless.1ad.0768.5248
+ messages[9]: _nameless.1ad.0768.60b8
+ messages[10]: _nameless.1ad.0768.5d48
+ messages[11]: _nameless.1ad.0768.5038
+ messages[12]: _nameless.1ad.0768.55b8
+ messages[13]: _nameless.1ad.0768.7b88
+ messages[14]: _nameless.1ad.0768.5a88
+ messages[15]: _nameless.1ad.0768.6218
+ messages[16]: _nameless.1ad.0768.7088
+ messages[17]: _nameless.1ad.0768.5718
+ messages[18]: _nameless.1ad.0768.6dc8
+ messages[19]: _nameless.1ad.0768.6e78
+ messages[20]: _nameless.1ad.0768.7138
+ messages[21]: _nameless.1ad.0768.62c8
+ messages[22]: _nameless.1ad.0768.7558
+ messages[23]: _nameless.1ad.0768.6428
+ messages[24]: _nameless.1ad.0768.57c8
+ messages[25]: _nameless.1ad.0768.6638
+ messages[26]: _nameless.1ad.0768.7818
+ messages[27]: _nameless.1ad.0768.5878
+}
+
+patch_notes_data : _nameless.1ad.0768.7ad8 {
+ game_version: "1.43"
+ title: "1.43"
+ url: "https://blog.scssoft.com/2021/12/american-truck-simulator-143-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- General Bugfixes<color value=@@clr_sel@@><br><br>Vehicles<br><br><color value=@@clr_txt@@>- Ownable Dump Trailers<br>- 2022 Freightliner Cascadia<color value=@@clr_sel@@><br><br>UI<br><br><color value=@@clr_txt@@>- New Loading Screen Images<br>- World Map Legend Filters<color value=@@clr_sel@@><br><br>Other<br><br><color value=@@clr_txt@@>- Improved Controller Support<br>- Implemented Sound Attenuation<br>- MSDF Font Implementation"
+}
+
+patch_notes_data : _nameless.1ad.0768.7348 {
+ game_version: "1.44"
+ title: "1.44"
+ url: "https://blog.scssoft.com/2022/05/american-truck-simulator-144-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- 2nd Phase of California Rework<br>- Border connections for several cities in New - Mexico refreshed<br>- Some New Mexico cities received road network reworks<br>- Unmarked Road Exploration<br>- General Map Bug Fixes<color value=@@clr_sel@@><br><br>Gameplay<br><br><color value=@@clr_txt@@>- Mod Refund Feature<br>- Licensed vs Aftermarket UI in browsers<br>- Force Feedback Upgrade<br>- Adjustable Suspension Height<br>- Interior Camera Horizontal Lock<br>- Smart Sequential Shifting<br>- New Special Transport Routes<br>- Vehicles<br>- New Freightliner Cascadia 2022 Interior Options<br>Ownable Drop Deck Trailers"
+}
+
+patch_notes_data : _nameless.1ad.0768.6fd8 {
+ game_version: "1.45"
+ title: "1.45"
+ url: "https://blog.scssoft.com/2022/07/american-truck-simulator-145-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- Cody + US-14 Addition to Wyoming DLC<br>- Gas & Truck Stops Rebranding<color value=@@clr_sel@@><br><br>Gameplay<br><br><color value=@@clr_txt@@>- Optional MOD Support for Convoys<br>- Rain Sensor Option<br>- Option to hide inaccessible road markers<color value=@@clr_sel@@><br><br>Vehicles<br><br><color value=@@clr_txt@@>- Ownable Cistern Trailers (Dry Bulk and Fuel Tank)"
+}
+
+patch_notes_data : _nameless.1ad.0768.52f8 {
+ game_version: "1.46"
+ title: Montana
+ url: "https://blog.scssoft.com/2022/08/montana-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Montana is home to extraordinary experiences and moments that will leave you in awe. This northern US state is untamed, wild and natural. Montana is a gateway to Glacier and Yellowstone\xe2\x80\x94two crown jewels of the national park system\xe2\x80\x94and is home to glistening glacial lakes, snow-capped mountain peaks, blue-ribbon trout streams, and mighty Missouri, Yellowstone, and Flathead Rivers. This is just the beginning; the stunning mountain scenery of Montana only accentuates the rustic charm of the small towns beneath it. And backcountry trails lead to wild, secluded spaces where it is still possible to be utterly alone.<br><br>So what exactly does our Montana DLC have to offer for truckers? These are just a few of the things we think you will love:<br><br>-<margin left=8>Deliver to and from 15 cities and discover 17 settlements</margin><br>-<margin left=8>Discover and deliver to Montana's important industries like Sugar Plants, Talc Factory, Silane Gas, Electric Network Service, and more!</margin><br>-<margin left=8>Drive on the Going-to-the-sun road.</margin><br>-<margin left=8>See landmarks unique to Montana</margin><br>-<margin left=8>Visit Glacier National Park and part of the Yellowstone National Park and get bird's-eye views with many new viewpoints.</margin><br>-<margin left=8>Admire accurate representations of cities like Helena, Bozeman, Missoula, Kalispell, and more!</margin><br>-<margin left=8>Visit and take a rest at famous Montana rest stops & gas stations.</margin><br>-<margin left=8>Unlock Montana-specific Steam Achievements<br>Vast, unspoiled, and wild, \xe2\x80\x9cBig Sky State\xe2\x80\x9d represents the very best of the American West. Rugged cowboys still saddle up to ride at ranches and wow crowds at rodeos. Ghost towns, state parks, and a one-of-a-kind Dinosaur Trail preserve a dazzling array of historical treasures.</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.76b8 {
+ game_version: "1.46"
+ title: "1.46"
+ url: "https://blog.scssoft.com/2022/11/american-truck-simulator-146-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- US-20 road between Idaho and Montana<br>- Idaho Viewpoints Redesign<color value=@@clr_sel@@><br><br>Vehicles<br><br><color value=@@clr_txt@@>- Ownable Cisterns - Chemical Trailers<br>-<margin left=8>Cascadia and Western Star 57X got custom infotainment implementation</margin><br>-<margin left=8>Infotainment/GPS screens on all trucks have switched off state separated from map zoom</margin><br>-<margin left=8>Cellphones and navigational devices got a custom implementation</margin><color value=@@clr_sel@@><br><br>Gameplay<br><br><color value=@@clr_txt@@>- New Gallery Feature<br>- Company Browser<br>- Custom City Intros<br>- Driveshaft Torque"
+}
+
+patch_notes_data : _nameless.1ad.0768.6378 {
+ game_version: "1.46"
+ title: Texas
+ url: "https://blog.scssoft.com/2022/11/texas-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Texas has a lot to offer, as our biggest map DLC for American Truck Simulator, it'll take you a while to see it all. In fact, we recommend you take your time to explore the lone star state which features:<br><br>-<margin left=8>Discover 29 explorable cities including Dallas, Fort Worth, Houston, Austin, San Antonio, El Paso & Galveston.</margin><br>-<margin left=8>Enjoy trucking through 50 scenic towns (settlements)</margin><br>-<margin left=8>Drive across 20,000 miles of the states road network</margin><br>-<margin left=8>Deliver to over 200 realistic industry depots including industries unique to Texas state (Offshore Shipyard, Cotton Ginning Plant, Glass Plant & Space Industries)</margin><br>-<margin left=8>Visit and see famous Landmarks including Starbay, El Capitan, Route 66, USS Lexington, Corpus Christi bridge, and the Salt Flats.</margin><br>-<margin left=8>Fuel up & rest in 60 unique truck stops and 30 dedicated rest areas</margin><br><br>Get your lasso ready and embark on your Texas-sized adventure. This probably ain\xe2\x80\x99t your first rodeo, right, partner?"
+}
+
+patch_notes_data : _nameless.1ad.0768.74a8 {
+ game_version: "1.47"
+ title: "1.47"
+ url: "https://blog.scssoft.com/2023/04/american-truck-simulator-147-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- Addition of World Ambient Sounds<br>- Uneven Surface Simulation<color value=@@clr_sel@@><br><br>Vehicles<br><br><color value=@@clr_txt@@>- Ownable Gas Cisterns<br>-<margin left=8>Adaptive Cruise Control & Emergency Brake System</margin><color value=@@clr_sel@@><br><br>Kenworth W900<br><br><color value=@@clr_txt@@>-<margin left=8>DEF-Less fuel tank options returned for certain engine types (150, 220 & 300 gal)</margin><br>-<margin left=8>Reinstated Cruise Control speed display on dashboard</margin><color value=@@clr_sel@@><br><br>Gameplay<br><br><color value=@@clr_txt@@>- Custom City Intros for Utah and Idaho<br>- Addition of Sound Direction Filter<br>-<margin left=8>Performance Improvements (night, bad weather, dense traffic)</margin><color value=@@clr_sel@@><br><br>UI<br><br><color value=@@clr_txt@@>- Career History UI Redesign <br>- In Game Update Log<br>- Economy Reset Teleport"
+}
+
+patch_notes_data : _nameless.1ad.0768.6bb8 {
+ game_version: "1.48"
+ title: "1.48"
+ url: "https://blog.scssoft.com/2023/07/american-truck-simulator-148-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<color value=@@clr_txt@@><br><br>- New Texas DLC Content<br><br><color value=@@clr_sel@@>Vehicles<color value=@@clr_txt@@><br><br>-<margin left=8>Electronic Stability Controls (Anti-Lock Braking System + Traction Control)</margin><br>- Reworked Vehicle Transport Trailers<br><br><color value=@@clr_sel@@>Gameplay<color value=@@clr_txt@@><br><br>- Custom City Intros (Washington DLC)<br>- Special Transport New Routes (Montana & Texas DLC)<br><br><color value=@@clr_sel@@>UI<color value=@@clr_txt@@><br><br>- Per-State Map Exploration<br>- Cities in the Gallery<br>- Options Sliders now feature numbers<br>- Input Wizard Control Selection UI Overhaul<br><br><color value=@@clr_sel@@>Other<color value=@@clr_txt@@><br><br>- Third-Party Mod Structure Change"
+}
+
+patch_notes_data : _nameless.1ad.0768.5248 {
+ game_version: "1.48"
+ title: Oklahoma
+ url: "https://blog.scssoft.com/2023/08/oklahoma-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "From the grand American highways running through the hills of dusk-red rock to leading cities bustling with culture, landmarks, and businesses, Oklahoma is a diverse state shaped by its history and industries.<br><br>Located in the south of the country, 'The Sooner State' generally tends to have a reputation of being a rather arid place, however, it\xe2\x80\x99s much better to avoid judging this book by its cover. The state is home to wonderful state parks, natural marvels, and historical places full of mysteries and legends. But those looking for something more practical instead will find their purpose as well since the local road network and a strong economy driven by natural gas and oil production will keep every trucker properly busy.<br><br>We suggest you take your time to savor every moment as you encounter the following features:<br><br>-<margin left=8>Discover 10 explorable cities including Tulsa and Oklahoma City</margin><br>-<margin left=8>Enjoy trucking through several scenic towns (settlements)</margin><br>-<margin left=8>Discover and deliver to Oklahoma's important industries like Bus Factory, Tire Factory, River Port, and more</margin><br>-<margin left=8>See several landmarks unique to Oklahoma including Skydance Bridge, University of Tulsa, and Route 66 Museum.</margin><br>-<margin left=8>Admire and explore Gloss Mountain and Beavers Bend State Parks</margin><br>-<margin left=8>Fuel up & rest in 30 unique truck stops</margin><br>-<margin left=8>Unlock Oklahoma-specific Steam achievements</margin><br><br>There's always more to the Sooner State than it might seem at first glance and the next awesome adventure might just be around the corner. We\xe2\x80\x99ll see you on the road!"
+}
+
+patch_notes_data : _nameless.1ad.0768.60b8 {
+ game_version: "1.49"
+ title: "1.49"
+ url: "https://blog.scssoft.com/2023/11/american-truck-simulator-149-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<color value=@@clr_txt@@><br><br>- PACCAR Technical Centre added to Washington State<br>- Mountains reworked around Salt Lake City (Utah DLC)<br><br><color value=@@clr_sel@@>Visual<color value=@@clr_txt@@><br><br>-<margin left=8>HDR Skyboxes, Moon and New Weather Effects</margin><br><br><color value=@@clr_sel@@>Vehicle<color value=@@clr_txt@@><br><br>- New Special Transport DLC Cargoes & Kansas Routes<br>- Automatic Headlights and High Beam<br><br><color value=@@clr_sel@@>Other<color value=@@clr_txt@@><br><br>- Used Truck Dealers<br>- Keybind Modifiers"
+}
+
+patch_notes_data : _nameless.1ad.0768.5d48 {
+ game_version: "1.49"
+ title: Kansas
+ url: "https://blog.scssoft.com/2023/11/kansas-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Introducing Kansas! A U.S State that is home to a truly authentic cowboy culture and miles of land littered with wildflowers. Located in the Midwest of the USA, Kansas is known for its native grasslands, streams, abundant blue skies, and green grassland vistas.<br><br>Once considered to be the country\xe2\x80\x99s agricultural heartland, 'The Sunflower State' has managed to attract many large businesses and develop in other industrial areas due to its central location and convenient infrastructure for logistics operations. But, as the nickname suggests, nature is certainly doing very well to keep up with technological progress, as the state parks and vast prairies offer unique views with a marvelous atmosphere that will leave every trucker passing by with something to remember.<br><br>Start a big adventure with the Kansas map expansion. Take your time and enjoy every moment as you discover these features:<br><br>-<margin left=8>Deliver to 14 explorable cities including Kansas City, Wichita, or Topeka</margin><br>-<margin left=8>See several landmarks unique to Kansas such as the historic Dodge City, Monument Rocks, and Mount Sunflower</margin><br>-<margin left=8>Become a trucker transporting goods for Kansas' key industries - Salt Mine, Food Factory, Car Factory, Building Material Factory, and Battery Factory</margin><br>-<margin left=8>Deliver cargo to Aerosystem, playing a key role in Wichita's aerospace industry</margin><br>-<margin left=8>Visit Hutchinson and admire the world's largest silos</margin><br>-<margin left=8>Play a crucial role in one of America's largest agricultural states. Transport goods that sustain Kansas' farming legacy</margin><br>-<margin left=8>Enjoy trucking through several scenic towns (settlements)</margin><br>-<margin left=8>Drive through expansive prairies, providing unforgettable views</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.5038 {
+ game_version: "1.50"
+ title: "1.50"
+ url: "https://blog.scssoft.com/2024/05/american-truck-simulator-150-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- California Rework - Phase 3<br><color value=@@clr_sel@@><br><br>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>International LT S13</margin><br>- International LoneStar (interior) and LT (exterior & interior) rework<br>- Lane assistant feature added<br>- New exhausts added for Western Star 49X<br><color value=@@clr_sel@@><br><br>UI<br><br><color value=@@clr_txt@@>- <margin left=8>Substantial UI design update (Home screen redesign, persistent Status Bar, Quick Menu, new fonts, icons and more)</margin><br>- Settings options show information about what they do<br><color value=@@clr_sel@@><br><br>Visual<br><br><color value=@@clr_txt@@>- Improvements in the rendering system<br><color value=@@clr_txt@@>- Temporal Anti-Aliasing feature added<br><color value=@@clr_txt@@>- Cascaded shadow updates<br><color value=@@clr_txt@@>- Soft particles<br><color value=@@clr_txt@@>- Lit/shadowed smoke<br><color value=@@clr_txt@@>- Far shadows<br><color value=@@clr_txt@@>- Optimized light computation<br><color value=@@clr_txt@@>- Frame rate limiter added<color value=@@clr_sel@@><br><br>Sound<br><br><color value=@@clr_txt@@>- Brake squeaking sounds added"
+}
+
+patch_notes_data : _nameless.1ad.0768.55b8 {
+ game_version: "1.50"
+ title: Nebraska
+ url: "https://blog.scssoft.com/2024/05/nebraska-dlc-release-sports-paint-jobs.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Located in the heart of the Great Plains, Nebraska\xe2\x80\x99s vast and diverse landscape consists of prairies, rolling hills, and the crucial Platte River. While hauling cargo through the Cornhusker State along historic routes, you will have many opportunities to witness iconic landmarks and truly immerse yourself in the state's spirit, from its pioneer history to the modern energy of cities full of ever-growing industries.<br><br> Take your time and enjoy every moment as you discover these features:<br><br>-<margin left=8>Deliver to 12 explorable cities including Lincoln, Omaha, North Platte, or Grand Island</margin><br>-<margin left=8>See several landmarks unique to Nebraska such as Carhenge, Scott Bluff National Monument, Archway Monument, McConaughy Lake, and many other memorials and iconic murals</margin><br>-<margin left=8>Become a trucker transporting goods to Nebraska's key industries \xe2\x80\x93 RV dealers, Utility Vehicle Factory, Soybean factories and various custom made farms</margin><br>-<margin left=8>Deliver cargo to the Sugar Beet Factory located in Scottsbluff, with its iconic tall storage silos</margin><br>-<margin left=8>Experience the brand new dynamic loading & unloading feature while delivering to selected agricultural depots</margin><br>-<margin left=8>Play a crucial role in one of America's major agricultural states. Transport corn, soybeans, sugar beat, grain and other produce that sustain Nebraska's farming legacy</margin><br>-<margin left=8>Pick up cargo at the world\xe2\x80\x99s largest train yard, the Baily Yard in North Platte and become a direct link to the state\xe2\x80\x99s expansive railroad network</margin><br>-<margin left=8>Enjoy trucking through 20 scenic towns (settlements)</margin><br>-<margin left=8>Drive through expansive prairies, providing unforgettable views</margin><br>-<margin left=8>Discover hidden treasures of Nebraska\xe2\x80\x99s countryside, viewpoints, easter eggs, and follow the historic Oregon Trail</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.7b88 {
+ game_version: "1.51"
+ title: "1.51"
+ url: "https://blog.scssoft.com/2024/09/american-truck-simulator-151-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- I-44 update for the Oklahoma DLC<br>- Vegetation update for the Texas DLC<br><br><color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- Dynamic cargo (un)loading of grain hoppers<br>- Automatic differential lock option<br>- Automatic blind spot sensor option<br><br><color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- FlowBelow update for various trucks<br>- Mack Black Anthem added<br><br><color value=@@clr_sel@@>UI<br><br><color value=@@clr_txt@@>- New Title Screen<br>- Search bar added to the settings menu<br>- <margin left=8>Accessibility and Interface categories added to the settings menu</margin><br>- Improved changing of desktop background<br>- New Controller Config<br><br><color value=@@clr_sel@@>Visuals<br><br><color value=@@clr_txt@@>- Enhanced interior cabin shadows in the truck cabin<br>"
+}
+
+patch_notes_data : _nameless.1ad.0768.5a88 {
+ game_version: "1.51"
+ title: Arkansas
+ url: "https://blog.scssoft.com/2024/09/arkansas-dlc-release-forest-machinery.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Located in the south-central region of the United States, the state is a nature wonderland with three national forests, many State Parks, nearly 9,000 miles of pristine streams and rivers like the Arkansas and Mississippi, as well as the ever-stretching Ozark and Ouachita mountain ranges.<br><br>While hauling cargo, you will be able to not only see some of these beautiful landscapes and areas, but travel through a variety of large and small towns and cities, where you'll find industries, landmarks and more.<br><br>Take your time and enjoy every moment as you discover:<br><br>-<margin left=8>10 explorable cities including Little Rock, Fortsmith, Fayetteville and Pine Bluff.</margin><br>-<margin left=8>See several landmarks unique to Arkansas such as the historical centre of Hot Springs with its Bathhouse Row and National Park, iconic art murals, the majestic Arlington Hotel, courthouses, churches and more.</margin><br>-<margin left=8>Enjoy trucking through 10 scenic towns (settlements)</margin><br>-<margin left=8>Discover a variety of different viewpoints across Arkansas</margin><br>-<margin left=8>See the famous Arkansas and Mississippi rivers which run through the State.</margin><br>-<margin left=8>Drive across the impressively large Emmitt Sanders Lock and Dam, which has been in operation since December 1968!</margin><br>-<margin left=8>Deliver to unique industries such as the Nuclear One power plant, and custom built River Port & Timber Harvest depots.</margin><br>-<margin left=8>Experience the new dynamic loading and unloading of logs onto your trailer.</margin><br>-<margin left=8>Discover the hidden treasures of Arkansas's countryside, forest, swampland, viewpoints, road network and more.</margin><br>"
+}
+
+patch_notes_data : _nameless.1ad.0768.6218 {
+ game_version: "1.52"
+ title: "1.52 \xe2\x80\x93 Driving Academy"
+ url: "https://blog.scssoft.com/2024/09/152-update-driving-academy.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Driving Academy teaches players truck driving, from basics to complex parking, with detailed instructions, diagrams, and tips. This new module offers increasingly challenging scenarios, inspired by real-life lessons. A new replay feature also lets drivers review their performance<br><br><color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Driving Academy game module</margin><br><br><color value=@@clr_sel@@>UI<br><br><color value=@@clr_txt@@>- <margin left=8>New in-game gamepad mapping mode</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.7088 {
+ game_version: "1.53"
+ title: "1.53"
+ url: "https://blog.scssoft.com/2024/11/american-truck-simulator-153-update_28.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- California Rework - Phase 4 release<br><br><color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Dynamic cargo loading & unloading of logs available throughout the USA</margin><br>- <margin left=8>New Special Transport route from Los Angeles to San Diego</margin><br>- <margin left=8>Raised speed limit for Special Transport jobs from 40 mph to 55 mph</margin><br><br><color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>The new Fifth Generation Freightliner Cascadia\xc2\xae added to Driving Academy</margin><br>- <margin left=8>Fully functional sliding tandems and fines system</margin><br><br><color value=@@clr_sel@@>UI<br><br><color value=@@clr_txt@@>- Visualization of changed options in the settings<br>- Smooth and Auto camera centering"
+}
+
+patch_notes_data : _nameless.1ad.0768.5718 {
+ game_version: "1.54"
+ title: "1.54"
+ url: "https://blog.scssoft.com/2025/03/american-truck-simulator-154-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Cargo System Redefined</margin><br>- <margin left=8>Driving Academy Rewards</margin><br><br><color value=@@clr_sel@@>Visual<br><br><color value=@@clr_txt@@>- <margin left=8>Truck Adjustment Menu Redesign</margin><br>- <margin left=8>First Launch Screen Flow Refresh</margin><br><br><color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>Lode King & Prestige Trailers Pack bug fixes</margin><br><br><color value=@@clr_sel@@>Other<br><br><color value=@@clr_txt@@>- <margin left=8>PhysX Implementation</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.6dc8 {
+ game_version: "1.54"
+ title: Missouri
+ url: "https://blog.scssoft.com/2025/04/missouri-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Get ready for an epic trucking journey to Missouri in American Truck Simulator! Explore vibrant cities and the state's diverse landscapes, from the rolling Ozark hills to charming small towns and vast farmlands.<br><br>New depots, iconic landmarks, and stunning underground warehouses bring the state's rich character to life and add realism to your trucking adventures. Engage in the heartbeat of Missouri's agriculture, transporting farm produce amidst fresh crops and rural vibes. Whether you're navigating urban streets in Saint Louis or cruising through the serene countryside, Missouri offers a diverse and exciting trucking experience.<br><br>Make the most of your visit to the wonderful Show Me State and enjoy every moment as you discover:<br><br>-<margin left=8>12 meticulously recreated cities including St. Louis, Kansas City, St. Joseph, and Jefferson City.</margin><br>-<margin left=8>See beautiful landmarks scattered across Missouri such as the iconic Gateway Arch in St. Louis, Missouri State Capitol in Jefferson City, the City Hall in Cape Girardeau and many more!</margin><br>-<margin left=8>Deliver new cargo and discover fresh industries such as a superstructure factory, feedmill and a historic beverage factory.</margin><br>-<margin left=8>Enjoy trucking through 9 scenic towns (settlements).</margin><br>-<margin left=8>Drive across the impressively large Bagnell Dam.</margin><br>-<margin left=8>Visit Springfield, the birthplace of Route 66.</margin><br>-<margin left=8>Transport goods to four unique underground warehouses.</margin><br>-<margin left=8>Stop by the beautiful Lake of the Ozarks and explore the vast Ozark Mountains.</margin><br>-<margin left=8>Uncover the hidden treasures of Missouri's countryside, forests, viewpoints, road network and more.</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.6e78 {
+ game_version: "1.55"
+ title: "1.55"
+ url: "https://blog.scssoft.com/2025/06/american-truck-simulator-155-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Driving Academy - Truck Driving Proficiency</margin><br>- <margin left=8>Map Improvements - \"My Location\" Hotkey</margin><br><br><color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- <margin left=8>New additional content for the Nebraska DLC - US-20, US-81, US-75 & the settlement of Laurel</margin><br><br><color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>Fifth Generation Freightliner Cascadia Update</margin><br>- <margin left=8>Kenworth T680 Update</margin><br>- <margin left=8>FlowBelow Painted Parts</margin><br>- <margin left=8>Farm Machinery DLC Update</margin><br><br><color value=@@clr_sel@@>Visual<br><br><color value=@@clr_txt@@>- <margin left=8>Custom city intros for New Mexico DLC</margin><br>- <margin left=8>Mail UX redesign</margin><br>- <margin left=8>Options QoL Improvements - Graphics settings visualisation</margin><br><br><color value=@@clr_sel@@>Other<br><br><color value=@@clr_txt@@>- <margin left=8>Steam achievements update with text and icon improvements</margin><br>- <margin left=8>Save manager improvements</margin><br>- <margin left=8>Asynchronous loading</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.7138 {
+ game_version: "1.55"
+ title: Iowa
+ url: "https://blog.scssoft.com/2025/07/iowa-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Set out on an epic journey to Iowa in American Truck Simulator! Explore the Hawkeye State as you drive along the iconic I-80 to the capital city of Des Moines and discover charming towns along the Mississippi River. Enjoy scenic rural landscapes, rolling hills, and winding rivers that capture the unique spirit of the Midwest.<br><br>Iowa, also known as the Corn State, is the heart of America's agricultural industry, being the largest producer of corn. As a trucker, you'll play a crucial role in transporting this vital produce across the nation. While on the road, you'll also encounter the iconic wind farms that define Iowa's skyline.<br><br>The Hawkeye State is a blend of natural beauty, rich agricultural heritage, and vibrant cities steeped in culture and history. The state is also dotted with plenty of roadside attractions. If you take the time to explore, you'll find Iowa is home to many unique landmarks, which we encourage you to discover and even take a photo or two.<br><br>Make the most of your visit to the Hawkeye State and enjoy every moment as you:<br><br>-<margin left=8>Truck through 12 cities including Des Moines, Cedar Rapids, Dubuque, Burlington, Iowa City, and more!</margin><br>-<margin left=8>Discover beautifully recreated landmarks like the Iowa State Capitol, Historic Cedar Covered Bridge, Tree in the Middle of the Road, or the world\xe2\x80\x99s largest grain bins.</margin><br>-<margin left=8>Deliver cargo to or from new depots \xe2\x80\x93 the agricultural factory and agricultural dealer.</margin><br>-<margin left=8>Visit the biggest truck stop we have ever built in ATS on Interstate 80!</margin><br>-<margin left=8>Become a vital part in transporting farm produce from the Hawkeye State all over the USA.</margin><br>-<margin left=8>Explore more than 15 scenic towns (settlements) on your travels such as Spencer, Clear Lake, Dyersville, Oskaloosa, or Traer!</margin><br>-<margin left=8>Pick up and deliver equipment and goods to the Aluminum Factory, a brand-new prefab depot featuring custom-designed assets.</margin><br>-<margin left=8>Admire the state\xe2\x80\x99s stunning expansive hills with terraced fields and picturesque farms.</margin><br>-<margin left=8>Keep goods flowing in and out of Iowa\xe2\x80\x99s huge ethanol plant depots, supporting its lead in U.S. ethanol production.</margin><br>-<margin left=8>Uncover Iowa\xe2\x80\x99s hidden gems, find hidden roads, viewpoints, and more!</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.62c8 {
+ game_version: "1.56"
+ title: "1.56"
+ url: "https://blog.scssoft.com/2025/09/american-truck-simulator-156-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Dynamic cargo improvements</margin><br>- <margin left=8>Camera zoom - hold/toggle</margin><br><br><color value=@@clr_sel@@>Visual<br><br><color value=@@clr_txt@@>- <margin left=8>Height blend</margin><br><br><color value=@@clr_sel@@>UI<br><br><color value=@@clr_txt@@>- <margin left=8>Career creation \xe2\x80\x93 redesigned UI/UX and start-up flow</margin><br>- <margin left=8>Management UI/UX improvements</margin><br><br><color value=@@clr_sel@@>Other<br><br><color value=@@clr_txt@@>- <margin left=8>DLC browser - redesigned</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.7558 {
+ game_version: "1.57"
+ title: "1.57"
+ url: "https://blog.scssoft.com/2025/11/american-truck-simulator-157-update-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- <margin left=8>Minor Existing Gas Stations Changes (Preparation for Road Trip)</margin><br><br><color value=@@clr_sel@@>Visual<br><br><color value=@@clr_txt@@>- <margin left=8>HDR Support</margin><br><color value=@@clr_txt@@>- <margin left=8>Reworked Players' Company Logos</margin><br><br><color value=@@clr_sel@@>UX<br><br><color value=@@clr_txt@@>- <margin left=8>Cursor Navigation Enhancements</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.6428 {
+ game_version: "1.57"
+ title: Louisiana
+ url: "https://blog.scssoft.com/2025/12/louisiana-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Embark on a journey to the Pelican State nestled in the south of the U.S.. Discover the subtropical climate of the state, which has allowed the magnificent brooding scenery of coastal bayous, and lush, dank vegetation to thrive.<br><br>Truckers can look forward to the beautiful and iconic landscape of this southern state, historical cities, miles and miles of long winding roads, and also the Mississippi River delta that has helped shape how the area looks today.<br><br>Louisiana has a diverse variety of industries ranging from agricultural production, fishing, forestry, to petroleum, gas, and coal. Thanks to this, drivers can haul plenty of different cargo types in and out of the Pelican State. We cannot understate the importance of waterways in this state, especially its canal system and the crucial role its ports play, such as the port of New Orleans, which ranks among the busiest in the country in terms of volume of seaborne freight handled, so there is plenty of cargo to transport for everyone!<br><br>-<margin left=8>11 explorable cities including New Orleans, Baton Rouge and Shreveport</margin><br>-<margin left=8>See several landmarks such as the Baton Rouge Capitol, the Superdome in New Orleans, and the Gothic Jail in DeRidder.</margin><br>-<margin left=8>Truck through 11 scenic towns (settlements) like Abbeville, Bastrop, or Mansfield.</margin><br>-<margin left=8>Visit the Avery Island featuring a famous hot chilli sauce factory.</margin><br>-<margin left=8>Venture into the Bayou region, a defining part of this southern state's identity.</margin><br>-<margin left=8>Drive across the Lake Pontchartrain Causeway or the Atchafalaya Basin Bridge.</margin><br>-<margin left=8>Discover and admire colonial architecture in cities such as New Orleans, Houma, and Lafayette.</margin><br>-<margin left=8>Immerse yourself in history along the banks of the Mississippi River and explore plantation complexes such as Oak Alley, Laura, and San Francisco.</margin><br>-<margin left=8>Deliver to unique industries such as LNG Terminals and Oil Services.</margin><br>-<margin left=8>Several new custom depots in the form of timber harvest sites, river ports, and shipyards!</margin><br>"
+}
+
+patch_notes_data : _nameless.1ad.0768.57c8 {
+ game_version: "1.58"
+ title: "1.58"
+ url: "https://blog.scssoft.com/2026/02/american-truck-simulator-158-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Driving Academy - Double Trailer Handling</margin><br><br><color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>Vehicle Behaviour Physics & Collisions Update</margin><br><br><color value=@@clr_sel@@>Map<br><br><color value=@@clr_txt@@>- <margin left=8>Route 66 Rework Project</margin><br><color value=@@clr_txt@@>- <margin left=8>Map Changes In Preparations for Road Trip </margin><br><color value=@@clr_txt@@>- <margin left=8>New Truck Garages </margin><br><br><color value=@@clr_sel@@>UI<br><br><color value=@@clr_txt@@>- <margin left=8>Tutorial Redesign & Contextual Hints</margin><br><color value=@@clr_txt@@>- <margin left=8>Route Advisor Redesign</margin><br><color value=@@clr_txt@@>- <margin left=8>Quick Info Feature</margin><br><color value=@@clr_txt@@>- <margin left=8>Management Screen Improvements</margin><br><color value=@@clr_txt@@>- <margin left=8>Truck Configurator Improvements</margin><br>"
+}
+
+patch_notes_data : _nameless.1ad.0768.6638 {
+ game_version: "1.59"
+ title: "1.59"
+ url: "https://blog.scssoft.com/2026/05/american-truck-simulator-159-update.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Gameplay<br><br><color value=@@clr_txt@@>- <margin left=8>Tow to Road Feature</margin><br><br><color value=@@clr_sel@@>UI/UX<br><br><color value=@@clr_txt@@>- <margin left=8>Advisor Update - Finances & Damage Widgets</margin><br>- <margin left=8>Skills UX Redesign</margin><br>- <margin left=8>QoL UI/UX Changes</margin><br><margin left=8>- <margin left=8>Improved News Banner Readability</margin></margin><br><margin left=8>- <margin left=8>World Map Pin Enhancements</margin></margin><br><margin left=8>- <margin left=8>Save Icon Update</margin></margin><br><margin left=8>- <margin left=8>Garage Cutscene Skipping</margin></margin><br><margin left=8>- <margin left=8>D-pad Accessibility Improvements</margin></margin><br><br><color value=@@clr_sel@@>Visuals<br><br><color value=@@clr_txt@@>- <margin left=8>Height Blend Improvements</margin><br><br><color value=@@clr_sel@@>Sounds<br><br><color value=@@clr_txt@@>- <margin left=8>Traffic Sound Rework</margin><br><br><color value=@@clr_sel@@>Detour Feature Maintenance<br><br><color value=@@clr_txt@@>- <margin left=8>Detour Feature Maintenance</margin><br><br>"
+}
+
+patch_notes_data : _nameless.1ad.0768.7818 {
+ game_version: "1.59"
+ title: Illinois
+ url: "https://blog.scssoft.com/2026/05/illinois-dlc-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "Welcome to the beautiful Prairie State! Illinois showcases the best of what the USA has to offer. Hop into your rig, hit the legendary Route 66, and journey through Springfield, the state\xe2\x80\x99s historic capital, to Chicago, one of the Midwest's most iconic cities.<br><br>Travel alongside the mighty Mississippi River, which defines the state\xe2\x80\x99s western border. Discover charming river towns, classic steamboats, and scenic vineyards dotting the landscape. In the southern part of Illinois, experience a blend of cities, lush farmland, and quaint small towns. Meanwhile, the northeastern region is a bustling hub of urban and suburban life, anchored by Chicago, the nation\xe2\x80\x99s third-largest city, nestled on the bank of Lake Michigan.<br><br>Illinois is not just about its picturesque landscapes, you can also be sure there will be no shortage of jobs waiting for you. The state ranks among the nation's leaders in exports, agricultural production, and manufacturing as it lies within both the old industrial belt and the fertile agricultural heart of the country.<br><br>-<margin left=8>Explore 11 faithfully recreated cities, such as Chicago, Springfield, Rockford, and Peoria!</margin><br>-<margin left=8>See iconic landmarks like Chicago\xe2\x80\x99s Buckingham Memorial Fountain, the Springfield State Capitol, or the Rock Valley College, and a meticulously recreated downtown in Rockford.</margin><br>-<margin left=8>Deliver cargo to brand-new industries, including a construction equipment factory and dealer, marinas on Lake Michigan and Rend Lake, and Chicago's famous international airport.</margin><br>-<margin left=8>Discover 7 scenic towns (settlements) like Macomb or Chenoa.</margin><br>-<margin left=8>Drive from the starting point of the legendary Route 66 in Chicago!</margin><br>-<margin left=8>Explore stunning natural locations including Rend Lake, the Mississippi River, Shawnee National Forest, and Lake Michigan.</margin><br>-<margin left=8>Become the vital link in Illinois\xe2\x80\x99 national rail network, picking up cargo from Chicago\xe2\x80\x99s Intermodal hub and delivering it by truck across the state.</margin><br>-<margin left=8>Enjoy varied driving conditions, from wide-open plains, hilly and forested areas to bustling urban streets in big cities.</margin><br>-<margin left=8>Uncover hidden gems across Illinois, from hidden roads and viewpoints to easter eggs and more!</margin>"
+}
+
+patch_notes_data : _nameless.1ad.0768.5878 {
+ game_version: "1.60"
+ title: "1.60"
+ url: "https://blog.scssoft.com/2026/06/american-truck-simulator-160-update-release.html?utm_source=ingame_ats&utm_medium=update_log"
+ text_pml: "<color value=@@clr_sel@@>Vehicles<br><br><color value=@@clr_txt@@>- <margin left=8>Players' Company Paint Jobs</margin><br>- <margin left=8>Kenworth TourAmerica Paint Jobsn</margin><br><br><color value=@@clr_sel@@>Visual<br><br><color value=@@clr_txt@@>- <margin left=8>Improved Material System</margin><br>- <margin left=8>Light Tweaks</margin><br><br><color value=@@clr_sel@@>Sound<br><br><color value=@@clr_txt@@>- <margin left=8>Game Radio</margin><br><br><color value=@@clr_sel@@>UI/UX<br><br><color value=@@clr_txt@@>- <margin left=8>Job Details Widget</margin><br><color value=@@clr_txt@@>- <margin left=8>Expanded Rest Mechanic</margin>"
+}
+
+}

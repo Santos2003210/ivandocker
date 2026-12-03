@@ -1,0 +1,12 @@
+SiiNunit
+{
+bcg_notification_data : _nameless.1ad.4c0c.4328 {
+ bcg_configs: 0
+ new_bcg_configs: 4
+ new_bcg_configs[0]: "config.dark_studio"
+ new_bcg_configs[1]: config
+ new_bcg_configs[2]: "config.tunnel"
+ new_bcg_configs[3]: "config.waves"
+}
+
+}

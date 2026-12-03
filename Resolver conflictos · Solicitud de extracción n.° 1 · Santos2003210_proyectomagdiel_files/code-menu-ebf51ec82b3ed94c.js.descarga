@@ -1,0 +1,2 @@
+performance.mark("js-parse-end:code-menu-ebf51ec82b3ed94c.js");
+export const __rspack_esm_ids=["e3"];export const __webpack_modules__={DZ(){}};import{__webpack_require__ as e}from"./wp-runtime-a07268e2f9a29b87.js";import*as o from"./code-menu-ebf51ec82b3ed94c.js";e.C(o),e(e.s="DZ");
